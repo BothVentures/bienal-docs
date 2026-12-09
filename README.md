@@ -1,13 +1,20 @@
 # bienal-docs
 
-Documentos del equipo de la Bienal Punta, publicados en GitHub Pages.
+Documentos de trabajo de la Bienal Punta, publicados en GitHub Pages: <https://bothventures.github.io/bienal-docs/>.
 
-**Regla:** este repo es público. Todo documento entra **cifrado** con [staticrypt](https://github.com/robinmoisson/staticrypt) (AES-256, PBKDF2). Nunca se sube un HTML en claro ni la clave. Las claves las da Mariano.
+**Regla (Mariano, 2026-12-09):** los documentos entran **en claro, sin contraseña**. Se comparten con el link y nada más. Una contraseña distinta por documento frenaba al equipo más de lo que protegía.
 
-Publicar o actualizar uno (desde el HTML fuente en `both_os`):
+Lo que sigue valiendo:
+
+- El repo es público: lo que entra acá lo puede leer cualquiera que llegue al repo. No entran precios de sponsors ni datos personales de contacto (Ley 18.331).
+- Cada HTML lleva `<meta name="robots" content="noindex,nofollow">` en el `<head>`, y `robots.txt` bloquea todo: los documentos no salen en buscadores.
+- La fuente vive en el brain (`bienal-punta-os`); acá se copia el HTML renderizado.
+
+Publicar o actualizar uno:
 
 ```bash
-npx --yes staticrypt@3.5.4 fuente.html -p "$CLAVE" --short -d carpeta/ --remember 30
+cp ../bienal-punta-os/<ruta>/<archivo>.html <carpeta>/
+# verificar el noindex, commit y push
 ```
 
-Después: agregar `<meta name="robots" content="noindex,nofollow">` al `<head>` del archivo cifrado.
+Los dos documentos de `arco/` (diciembre 2026) siguen cifrados con su clave de entonces.
