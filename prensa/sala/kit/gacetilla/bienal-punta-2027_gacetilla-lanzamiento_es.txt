@@ -2,7 +2,7 @@ PUNTA DEL ESTE SERÁ SEDE DE LA PRIMERA BIENAL BLOCKCHAIN
 
 El 5 y 6 de marzo de 2027, Punta del Este recibe la primera edición de la Bienal Blockchain Punta, un encuentro que reúne a inversores, reguladores y a quienes diseñan la infraestructura financiera de la región. Tendrá un foro privado, por invitación, y una cumbre abierta para 600 asistentes.
 
-Punta del Este, [fecha de publicación]. La Bienal se realiza en el Museo de Arte Contemporáneo Atchugarry (MACA) y en Casa Manantial. Busca abrir el diálogo entre los actores financieros, tecnológicos e institucionales de América Latina en un momento en que las reglas se están escribiendo: el registro de proveedores de servicios de activos virtuales del Banco Central del Uruguay cierra el 31 de marzo de 2027, el mismo mes del encuentro.
+Punta del Este, 15 de diciembre de 2026 [a confirmar según la programación del medio]. La Bienal se realiza en el Museo de Arte Contemporáneo Atchugarry (MACA) y en Casa Manantial. Busca abrir el diálogo entre los actores financieros, tecnológicos e institucionales de América Latina en un momento en que las reglas se están escribiendo: el registro de proveedores de servicios de activos virtuales del Banco Central del Uruguay cierra el 31 de marzo de 2027, el mismo mes del encuentro.
 
 La primera edición tiene dos jornadas:
 
@@ -19,11 +19,13 @@ Los temas de la agenda
 
 En las próximas semanas se anunciarán los primeros oradores, nacionales e internacionales.
 
-[Cita de René Labarthe, dos frases: la proponen Paula y Lola, René la reescribe o la firma.]
+«La tecnología que va a mover el dinero en los próximos años ya se está construyendo, y gran parte de esa conversación pasa por América Latina. Queremos que en Punta del Este estén en la misma mesa quienes la construyen, quienes invierten y quienes la regulan», dijo René Labarthe, [cargo]. [Cita propuesta: la aprueba René. Hay otra opción en la propuesta del kit.]
 
 Uruguay, un escenario para la innovación financiera
 
 Uruguay tiene un marco legal específico para los activos virtuales desde septiembre de 2024, con la Ley N.º 20.345, complementado en 2026 por la normativa del Banco Central del Uruguay. Su estabilidad política y su seguridad jurídica lo hacen un lugar natural para este diálogo. Punta del Este reúne cada verano a una comunidad creciente de emprendedores, inversores y referentes de la tecnología de Uruguay, Argentina y Brasil.
+
+«Uruguay tiene lo que esta conversación necesita: reglas claras, instituciones que dialogan y un lugar donde la región ya se encuentra. La Bienal quiere sumar a todos los actores, públicos y privados, para que esa conversación se convierta en proyectos», dijo Daiana Goldenberg, [cargo]. [Cita propuesta: la aprueba Daiana. Hay otra opción en la propuesta del kit.]
 
 SOBRE LA BIENAL
 Bienal Punta es un encuentro que se hace cada dos años en Punta del Este, Uruguay, donde el capital de la región, quienes lo regulan y quienes construyen su infraestructura se sientan a la misma mesa. Cada edición tiene un tema: la primera, la Bienal Blockchain Punta, se realiza el 5 y 6 de marzo de 2027 en el Museo de Arte Contemporáneo Atchugarry (MACA) y en Casa Manantial, y está dedicada a las stablecoins y los pagos, la tokenización de activos reales y las finanzas agénticas. La produce Both Ventures, con Casa Manantial como co-productor. Más información en bienalpunta.com.
@@ -36,13 +38,13 @@ Formato: Dos jornadas. El Foro (viernes 5, privado, por invitación) y la Cumbre
 Agenda: Stablecoins & Payments · RWA & Tokenization · Agentic Finance & Commerce
 Para quién: Inversores, reguladores, instituciones financieras y quienes construyen la infraestructura financiera de América Latina
 Cada cuánto: Cada dos años en Punta del Este. El tema cambia con cada edición: el de 2027 es blockchain
-Organiza: Both Ventures, con Casa Manantial como co-productor [René confirma cómo se dice]
+Organiza: Both Ventures, con Casa Manantial como co-productor
 Entradas: Lista de espera en bienalpunta.com
 Redes: Instagram y X: @bienalpunta
-Prensa: prensa@bienalpunta.com [casilla a crear; si no está el 16-dic, info@bienalpunta.com]
+Prensa: info@bienalpunta.com
 
 CONTACTO DE PRENSA
-Mail: prensa@bienalpunta.com
+Mail: info@bienalpunta.com
 Teléfono y WhatsApp: [número de prensa: lo define Lola]
 Responsable: [Nombre de quien atiende prensa, Arco]
 Sitio: bienalpunta.com

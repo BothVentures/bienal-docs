@@ -256,7 +256,7 @@ section[id]{scroll-margin-top:96px}
 <body>
 <div class="bar"><div class="shell">
   <a class="lock" href="#inicio" aria-label="Bienal Punta"><span class="p">BIENAL</span><span class="s">Punta</span><span class="pie">Kit de prensa</span></a>
-  <nav class="nav" aria-label="Secciones"><a href="#s01">El kit</a><a href="#s02">Research</a><a href="#s03">Dónde vive</a><a href="#s04">Cómo se comparte</a><a href="#s05">Secuencia</a><a href="#s06">Textos</a><a href="#s07">Qué falta</a><a href="#s08">Decidir</a></nav>
+  <nav class="nav" aria-label="Secciones"><a href="#s01">El kit</a><a href="#s02">Research</a><a href="#s03">Dónde vive</a><a href="#s04">Cómo se comparte</a><a href="#s05">Secuencia</a><a href="#s06">Textos</a><a href="#s07">Citas</a><a href="#s08">Qué falta</a><a href="#s09">Decidir</a></nav>
   <div class="right"><span class="ord">Nº 001</span><button class="tog" id="tog" type="button" aria-pressed="false" title="Modo noche">◐</button></div>
 </div></div>
 <main class="wrap">
@@ -268,12 +268,12 @@ section[id]{scroll-margin-top:96px}
         <h1 class="h">Kit de <em>prensa</em></h1>
         <p><strong>Qué es.</strong> La propuesta para el kit de prensa del lanzamiento: qué lleva, dónde vive y cómo le llega a cada periodista. La primera versión del kit ya está armada (la sala de prensa y el ZIP); acá está cómo se manda.</p>
 <p><strong>En una línea.</strong> El kit es una página, no un adjunto: <code>bienalpunta.com/prensa</code>, bilingüe, con un ZIP para bajar. El mail lleva la gacetilla en el cuerpo y el link. WhatsApp solo para quien ya conoce a René, y como aviso, nunca en lugar del mail.</p>
-        <div class="pills"><span class="pill pill--sage"><i></i>Kit armado</span><span class="pill pill--peri"><i></i>Gacetilla en el Doc</span><span class="pill pill--tan"><i></i>Falta: firma, prensa@, contacto</span></div>
+        <div class="pills"><span class="pill pill--sage"><i></i>Kit armado</span><span class="pill pill--peri"><i></i>Gacetilla en el Doc</span><span class="pill pill--tan"><i></i>Falta: firma, citas, contacto</span></div>
       </div>
       <div class="tiles n3">
-        <div class="ficha kpi"><span class="k">Lanzamiento</span><span class="num lg">17·12</span><span class="small mut">7:00, El Observador primero</span></div>
+        <div class="ficha kpi"><span class="k">Lanzamiento</span><span class="num lg">15·12</span><span class="small mut">martes, según la programación del medio</span></div>
         <div class="ficha kpi"><span class="k">Canales</span><span class="num lg">2</span><span class="small mut">mail siempre; WhatsApp si hay relación</span></div>
-        <div class="ficha kpi"><span class="k">Pendientes</span><span class="num lg">7</span><span class="small mut">ver § 7, con dueño y fecha</span></div>
+        <div class="ficha kpi"><span class="k">Pendientes</span><span class="num lg">7</span><span class="small mut">ver § 8, con dueño y fecha</span></div>
       </div>
     </div>
     <div class="c5 stack">
@@ -357,8 +357,8 @@ Hallazgo">Los eventos serios publican criterios de acreditación: notas reciente
   <div class="cab"><div><span class="k">03 · Dónde vive: una página, no un archivo</span><h2 class="h">Dónde vive: una página, no un <em>archivo</em></h2></div><span class="ord">03</span></div>
   <div class="ficha shell prosa"><p><strong>Propuesta: <code>bienalpunta.com/prensa</code></strong> (y <code>bienalpunta.com/prensa?lang=en</code> para la prensa de afuera). Un periodista confía más en el dominio del evento que en un Drive o en un link de GitHub, y la sala es lo primero que mira cuando busca el evento.</p>
 <ul>
-<li><strong>Hasta el lanzamiento:</strong> <code>bienalpunta.com/prensa</code> no está en línea. La vista previa para el equipo está en bienal-docs (GitHub Pages, sin indexar, sin clave): ahí se prueban las descargas y se junta el feedback. Lleva el borrador de la gacetilla, así que el link no sale del equipo hasta el 17.</li>
-<li><strong>El 17-dic, a las 7:00:</strong> se publica junto con la nota de El Observador. Antes no, porque rompería el embargo.</li>
+<li><strong>Hasta el lanzamiento:</strong> <code>bienalpunta.com/prensa</code> no está en línea. La vista previa para el equipo está en bienal-docs (GitHub Pages, sin indexar, sin clave): ahí se prueban las descargas y se junta el feedback. Lleva el borrador de la gacetilla, así que el link no sale del equipo hasta el 15.</li>
+<li><strong>El martes 15-dic, a primera hora</strong> (o cuando el medio la programe): se publica junto con la nota de El Observador. Antes no, porque rompería el embargo.</li>
 <li><strong>Cómo se publica:</strong> con <code>scripts/deploy-site.sh</code>, sumando la carpeta <code>marketing/prensa/sala/</code> como <code>/prensa</code>. Es un cambio chico en el script; lo hace Mariano cuando René dé el OK. Lleva <code>noindex</code> hasta ese OK, como el resto del sitio.</li>
 <li><strong>Sin UTM en el link de prensa.</strong> El periodista copia el link en su nota; un <code>?utm_…</code> terminaría publicado. Se mide por referencia en GA4.</li>
 </ul></div>
@@ -377,13 +377,13 @@ Hallazgo">Los eventos serios publican criterios de acreditación: notas reciente
 <tbody>
 <tr><td data-l="
 
-Destinatario"><strong>El Observador</strong> (exclusiva de horas)</td><td data-l="Canal">Mail con embargo, después de que Marco Simeone y René lo acuerden</td><td data-l="Quién">Lola, desde <code>prensa@</code> con copia a René</td><td data-l="Qué lleva">Gacetilla en el cuerpo, PDF adjunto (es el único caso, porque lo esperan), link privado a la sala y la oferta de entrevista con René</td></tr>
+Destinatario"><strong>El Observador</strong> (exclusiva de horas)</td><td data-l="Canal">Mail con embargo, después de que Marco Simeone y René lo acuerden</td><td data-l="Quién">Lola, desde info@ con copia a René</td><td data-l="Qué lleva">Gacetilla en el cuerpo, PDF adjunto (es el único caso, porque lo esperan), link privado a la sala y la oferta de entrevista con René</td></tr>
 <tr><td data-l="
 
 Destinatario"><strong>Medios de René</strong> (Infobae, La Nación, Cointelegraph)</td><td data-l="Canal">WhatsApp de René como aviso, y el mail</td><td data-l="Quién">René avisa; Lola manda el mail</td><td data-l="Qué lleva">El WhatsApp dice que llega el mail y deja el link. El mail lleva todo</td></tr>
 <tr><td data-l="
 
-Destinatario"><strong>El resto de la base de Paula</strong> (Filonews, Ámbito, El País, Búsqueda, medios cripto)</td><td data-l="Canal">Mail, uno a uno</td><td data-l="Quién">Paula, desde <code>prensa@</code></td><td data-l="Qué lleva">Dos líneas personales, el pitch, la gacetilla en el cuerpo, el link</td></tr>
+Destinatario"><strong>El resto de la base de Paula</strong> (Filonews, Ámbito, El País, Búsqueda, medios cripto)</td><td data-l="Canal">Mail, uno a uno</td><td data-l="Quién">Paula, desde info@</td><td data-l="Qué lleva">Dos líneas personales, el pitch, la gacetilla en el cuerpo, el link</td></tr>
 <tr><td data-l="
 
 Destinatario"><strong>Prensa cripto en inglés</strong> (CoinDesk, The Block, Decrypt)</td><td data-l="Canal">Mail en inglés</td><td data-l="Quién">Lola</td><td data-l="Qué lleva">El ángulo regulatorio: el registro del BCU cierra en marzo</td></tr>
@@ -393,7 +393,7 @@ Destinatario"><strong>Prensa cripto en inglés</strong> (CoinDesk, The Block, De
 <p><strong>Lo que no se hace:</strong> no se manda en copia a todos (CCO masivo), no se adjunta el ZIP, no se pega la gacetilla en WhatsApp, no se usan listas de difusión y no se manda desde el motor del outreach en frío (Mica).</p></div>
 </section>
 <section id="s05">
-  <div class="cab"><div><span class="k">05 · La secuencia, atada al lanzamiento del 17-dic</span><h2 class="h">La secuencia, atada al lanzamiento del <em>17-dic</em></h2></div><span class="ord">05</span></div>
+  <div class="cab"><div><span class="k">05 · La secuencia, atada al lanzamiento del 15-dic</span><h2 class="h">La secuencia, atada al lanzamiento del <em>15-dic</em></h2></div><span class="ord">05</span></div>
   <div class="ficha shell prosa"><div class="tw"><table class="rwd">
 <thead>
 <tr>
@@ -405,33 +405,31 @@ Destinatario"><strong>Prensa cripto en inglés</strong> (CoinDesk, The Block, De
 <tbody>
 <tr><td data-l="
 
-Cuándo">lunes 14</td><td data-l="Qué">Casilla <code>prensa@bienalpunta.com</code> creada; Lola con acceso</td><td data-l="Quién">Mariano</td></tr>
+Cuándo">viernes 11</td><td data-l="Qué">El kit va a Arco para su revisión; lo amarillo es lo que falta</td><td data-l="Quién">Mariano</td></tr>
 <tr><td data-l="
 
-Cuándo">lunes 14</td><td data-l="Qué">El Observador confirma fecha y formato</td><td data-l="Quién">René, con Marco Simeone</td></tr>
+Cuándo">lunes 14</td><td data-l="Qué">El Observador confirma fecha y formato. Si el medio la corre, se corre todo el cuadro</td><td data-l="Quién">René, con Marco Simeone</td></tr>
 <tr><td data-l="
 
-Cuándo">martes 15</td><td data-l="Qué">Nombre y WhatsApp del contacto de prensa</td><td data-l="Quién">Lola</td></tr>
+Cuándo">lunes 14</td><td data-l="Qué">René firma la gacetilla y su cita; Daiana aprueba la suya; Lola completa el contacto de prensa. Se pegan en el kit y se corre el build final</td><td data-l="Quién">René · Daiana · Lola · Mariano</td></tr>
 <tr><td data-l="
 
-Cuándo">miércoles 16</td><td data-l="Qué">René firma la gacetilla, la cita y el texto institucional; se pegan en el kit y se corre el build final</td><td data-l="Quién">René · Mariano</td></tr>
+Cuándo">lunes 14, tarde</td><td data-l="Qué">Mail con embargo a El Observador</td><td data-l="Quién">Lola</td></tr>
 <tr><td data-l="
 
-Cuándo">miércoles 16, tarde</td><td data-l="Qué">Mail con embargo a El Observador</td><td data-l="Quién">Lola</td></tr>
+Cuándo">martes 15, 7:00</td><td data-l="Qué">Sale la nota en El Observador; se publica <code>bienalpunta.com/prensa</code> y las redes</td><td data-l="Quién">Mariano · Lola</td></tr>
 <tr><td data-l="
 
-Cuándo">jueves 17, 7:00</td><td data-l="Qué">Sale la nota en El Observador; se publica <code>bienalpunta.com/prensa</code> y las redes</td><td data-l="Quién">Mariano · Lola</td></tr>
+Cuándo">martes 15, 10:00–12:00</td><td data-l="Qué">WhatsApp de René a sus medios; mails uno a uno al resto de la base, antes del mediodía</td><td data-l="Quién">René · Paula · Lola</td></tr>
 <tr><td data-l="
 
-Cuándo">jueves 17, 10:00–12:00</td><td data-l="Qué">WhatsApp de René a sus medios; mails uno a uno al resto de la base, antes del mediodía</td><td data-l="Quién">René · Paula · Lola</td></tr>
-<tr><td data-l="
-
-Cuándo">martes 22</td><td data-l="Qué">Un solo seguimiento a quien no respondió, con un dato nuevo si lo hay. Después de las fiestas, la próxima gacetilla (un speaker con OK)</td><td data-l="Quién">Paula</td></tr>
+Cuándo">lunes 21</td><td data-l="Qué">Un solo seguimiento a quien no respondió, con un dato nuevo si lo hay. Después de las fiestas, la próxima gacetilla (un speaker con OK)</td><td data-l="Quién">Paula</td></tr>
 <tr><td data-l="
 
 Cuándo">siempre</td><td data-l="Qué">Cada nota publicada entra a <code>marketing/prensa/menciones.md</code></td><td data-l="Quién">Lola</td></tr>
 </tbody>
-</table></div></div>
+</table></div>
+<h2><strong>La fecha la fijó Mariano el 11-dic: martes 15, sujeta a la programación del medio.</strong> Cambia el jueves 17 del plan mínimo (<code>marketing/2026-12-10-lanzamiento-plan-minimo.md</code>). El martes es además el día que mejor rinde para mandar a prensa (§ 2). Todo lo de prensa sale de info@bienalpunta.com: no se crea una casilla aparte (Mariano, 11-dic).</h2></div>
 </section>
 <section id="s06">
   <div class="cab"><div><span class="k">06 · Los textos, listos para usar</span><h2 class="h">Los textos, listos para <em>usar</em></h2></div><span class="ord">06</span></div>
@@ -459,17 +457,17 @@ Si te sirve, coordinamos una entrevista con René Labarthe, de la organización.
 
 Saludos,
 [Nombre] · Prensa · Bienal Blockchain Punta
-prensa@bienalpunta.com · [WhatsApp]
+info@bienalpunta.com · [WhatsApp]
 
 —
 [gacetilla pegada como texto]
 </pre></div>
 <h3>Mail con embargo a El Observador</h3>
-<div class="cpw"><button class="pill cp" type="button">Copiar</button><pre>Asunto: EMBARGO hasta el jueves 17, 7:00 · Bienal Blockchain Punta
+<div class="cpw"><button class="pill cp" type="button">Copiar</button><pre>Asunto: EMBARGO hasta el martes 15, 7:00 · Bienal Blockchain Punta
 
 Hola [nombre]:
 
-Como hablaron con René, te mandamos primero la gacetilla de lanzamiento de la Bienal Blockchain Punta. Está embargada hasta el jueves 17 de diciembre a las 7:00 (hora de Uruguay); hasta entonces no sale a ningún otro medio.
+Como hablaron con René, te mandamos primero la gacetilla de lanzamiento de la Bienal Blockchain Punta. Está embargada hasta el martes 15 de diciembre a las 7:00 (hora de Uruguay); hasta entonces no sale a ningún otro medio.
 
 Va abajo en texto y adjunta en PDF. Fotos, logos y datos en el kit: [link privado a la sala]
 
@@ -477,7 +475,7 @@ René está disponible para una entrevista antes de la publicación: decinos dí
 
 Gracias,
 [Nombre] · Prensa · Bienal Blockchain Punta
-prensa@bienalpunta.com · [WhatsApp]
+info@bienalpunta.com · [WhatsApp]
 </pre></div>
 <h3>Pitch en inglés (prensa cripto y regional)</h3>
 <div class="cpw"><button class="pill cp" type="button">Copiar</button><pre>Subject: Uruguay to host first Bienal Blockchain, March 2027
@@ -494,7 +492,7 @@ Happy to set up an interview with René Labarthe, from the organising team.
 
 Best,
 [Name] · Press · Bienal Blockchain Punta
-prensa@bienalpunta.com · [WhatsApp]
+info@bienalpunta.com · [WhatsApp]
 </pre></div>
 <h3>Seguimiento (uno solo)</h3>
 <div class="cpw"><button class="pill cp" type="button">Copiar</button><pre>Asunto: Re: Punta del Este, sede de la primera Bienal Blockchain
@@ -503,7 +501,25 @@ Hola [nombre], te reenvío esto por si se perdió en la semana. [Si hay: un dato
 </pre></div></div>
 </section>
 <section id="s07">
-  <div class="cab"><div><span class="k">07 · Qué falta para que salga</span><h2 class="h">Qué falta para que <em>salga</em></h2></div><span class="ord">07</span></div>
+  <div class="cab"><div><span class="k">07 · Las citas: dos opciones para cada uno</span><h2 class="h">Las citas: dos opciones para cada <em>uno</em></h2></div><span class="ord">07</span></div>
+  <div class="ficha shell prosa"><p>Livianas, para que cualquier sector las pueda leer sin incomodarse: nada de superlativos, nada contra nadie, sin promesas. La de René mira a la tecnología y a por qué importa ahora; la de Daiana, a Uruguay como lugar donde la región se junta. En la gacetilla va la opción A de cada uno, marcada en amarillo.</p>
+<h3>René Labarthe</h3>
+<p><strong>A (la que está en la gacetilla).</strong></p>
+<div class="cpw"><button class="pill cp" type="button">Copiar</button><pre>«La tecnología que va a mover el dinero en los próximos años ya se está construyendo, y gran parte de esa conversación pasa por América Latina. Queremos que en Punta del Este estén en la misma mesa quienes la construyen, quienes invierten y quienes la regulan.»
+</pre></div>
+<p><strong>B.</strong></p>
+<div class="cpw"><button class="pill cp" type="button">Copiar</button><pre>«Blockchain dejó de ser una promesa: hoy ya mueve pagos y activos reales. La Bienal es una invitación a mirar juntos lo que viene, con la curiosidad y la seriedad que el tema merece.»
+</pre></div>
+<h3>Daiana Goldenberg</h3>
+<p><strong>A (la que está en la gacetilla).</strong></p>
+<div class="cpw"><button class="pill cp" type="button">Copiar</button><pre>«Uruguay tiene lo que esta conversación necesita: reglas claras, instituciones que dialogan y un lugar donde la región ya se encuentra. La Bienal quiere sumar a todos los actores, públicos y privados, para que esa conversación se convierta en proyectos.»
+</pre></div>
+<p><strong>B.</strong></p>
+<div class="cpw"><button class="pill cp" type="button">Copiar</button><pre>«Punta del Este siempre fue un punto de encuentro para la región. Con la Bienal queremos que también lo sea para quienes están pensando el futuro de las finanzas: bancos, reguladores, emprendedores e inversores, en un mismo lugar.»
+</pre></div></div>
+</section>
+<section id="s08">
+  <div class="cab"><div><span class="k">08 · Qué falta para que salga</span><h2 class="h">Qué falta para que <em>salga</em></h2></div><span class="ord">08</span></div>
   <div class="ficha shell prosa"><div class="tw"><table class="rwd">
 <thead>
 <tr>
@@ -515,33 +531,33 @@ Hola [nombre], te reenvío esto por si se perdió en la semana. [Si hay: un dato
 <tbody>
 <tr><td data-l="
 
-Qué">Gacetilla firmada, con la cita</td><td data-l="Quién">Paula y Lola proponen, René firma</td><td data-l="Para cuándo">miércoles 16</td></tr>
+Qué">Gacetilla firmada</td><td data-l="Quién">Paula y Lola ajustan en el Doc, René firma</td><td data-l="Para cuándo">lunes 14</td></tr>
 <tr><td data-l="
 
-Qué">Texto institucional y cómo se nombra a Casa Manantial (la línea «Organiza»)</td><td data-l="Quién">René</td><td data-l="Para cuándo">miércoles 16</td></tr>
+Qué">Las dos citas: elegir una opción y aprobarla (§ 7)</td><td data-l="Quién">René · Daiana</td><td data-l="Para cuándo">lunes 14</td></tr>
 <tr><td data-l="
 
-Qué">Casilla <code>prensa@bienalpunta.com</code></td><td data-l="Quién">Mariano</td><td data-l="Para cuándo">lunes 14</td></tr>
+Qué">El cargo con el que firma cada cita</td><td data-l="Quién">René · Daiana</td><td data-l="Para cuándo">lunes 14</td></tr>
 <tr><td data-l="
 
-Qué">Nombre y WhatsApp del contacto de prensa</td><td data-l="Quién">Lola</td><td data-l="Para cuándo">martes 15</td></tr>
+Qué">Nombre, teléfono y WhatsApp del contacto de prensa</td><td data-l="Quién">Lola</td><td data-l="Para cuándo">lunes 14</td></tr>
 <tr><td data-l="
 
-Qué">Originales en alta de las fotos del MACA y de Casa Manantial (las del kit tienen 2000 px o menos)</td><td data-l="Quién">Daiana con el museo · René con Casa Manantial</td><td data-l="Para cuándo">martes 15</td></tr>
+Qué">Confirmar fechas de acreditación (26-feb) y briefing (2-mar)</td><td data-l="Quién">Lola</td><td data-l="Para cuándo">lunes 14</td></tr>
 <tr><td data-l="
 
-Qué">Confirmar fechas de acreditación (26-feb) y briefing (2-mar)</td><td data-l="Quién">Lola</td><td data-l="Para cuándo">martes 15</td></tr>
+Qué">Originales en alta de las fotos del MACA y de Casa Manantial (las del kit tienen 2000 px o menos)</td><td data-l="Quién">Daiana con el museo · René con Casa Manantial</td><td data-l="Para cuándo">cuando se pueda</td></tr>
 <tr><td data-l="
 
-Qué"><code>/prensa</code> en el sitio, publicado el 17 a las 7:00</td><td data-l="Quién">Mariano, con OK de René</td><td data-l="Para cuándo">jueves 17</td></tr>
+Qué"><code>/prensa</code> en el sitio, publicado el 15 a primera hora</td><td data-l="Quién">Mariano, con OK de René</td><td data-l="Para cuándo">martes 15</td></tr>
 </tbody>
 </table></div></div>
 </section>
-<section id="s08">
-  <div class="cab"><div><span class="k">08 · Lo que hay que decidir</span><h2 class="h">Lo que hay que <em>decidir</em></h2></div><span class="ord">08</span></div>
+<section id="s09">
+  <div class="cab"><div><span class="k">09 · Lo que hay que decidir</span><h2 class="h">Lo que hay que <em>decidir</em></h2></div><span class="ord">09</span></div>
   <div class="ficha shell prosa"><ol>
 <li><strong>¿La sala va en <code>bienalpunta.com/prensa</code>?</strong> Propuesta: sí. La alternativa es bienal-docs (GitHub Pages), que funciona pero no es el dominio del evento. Decide Mariano.</li>
-<li><strong>¿Quién firma los mails: Lola desde <code>prensa@</code>, o René?</strong> Propuesta: Lola desde <code>prensa@</code> con copia a René, y René solo en el WhatsApp. Así la relación queda en la casilla y no en un teléfono. Deciden René y Lola.</li>
+<li><strong>¿Quién firma los mails: Lola desde info@, o René?</strong> Propuesta: Lola desde info@ con copia a René, y René solo en el WhatsApp. Así la relación queda en la casilla y no en un teléfono. Deciden René y Lola.</li>
 <li><strong>¿El kit sale en inglés el mismo día?</strong> Propuesta: sí; ya está armado, y la prensa cripto lee en inglés. Decide René.</li>
 </ol></div>
 </section>

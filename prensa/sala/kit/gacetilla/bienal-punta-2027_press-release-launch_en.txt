@@ -2,7 +2,7 @@ PUNTA DEL ESTE TO HOST THE FIRST BIENAL BLOCKCHAIN
 
 On March 5 and 6, 2027, Punta del Este, Uruguay, hosts the first edition of Bienal Blockchain Punta, a gathering of investors, regulators and the people designing the region's financial infrastructure. It has a private, invitation-only forum and an open summit for 600 attendees.
 
-Punta del Este, Uruguay, [publication date]. The Bienal takes place at the Atchugarry Museum of Contemporary Art (MACA) and at Casa Manantial. It sets out to open a conversation between Latin America's financial, technology and institutional players at a moment when the rules are being written: the Central Bank of Uruguay's registry of virtual asset service providers closes on March 31, 2027, the same month as the gathering.
+Punta del Este, Uruguay, December 15, 2026 [to be confirmed with the outlet's schedule]. The Bienal takes place at the Atchugarry Museum of Contemporary Art (MACA) and at Casa Manantial. It sets out to open a conversation between Latin America's financial, technology and institutional players at a moment when the rules are being written: the Central Bank of Uruguay's registry of virtual asset service providers closes on March 31, 2027, the same month as the gathering.
 
 The first edition has two days:
 
@@ -19,11 +19,13 @@ The agenda
 
 The first speakers, from Uruguay and abroad, will be announced in the coming weeks.
 
-[Quote from René Labarthe, two sentences.]
+"The technology that will move money in the coming years is being built right now, and much of that conversation runs through Latin America. In Punta del Este we want the people building it, investing in it and regulating it at the same table," said René Labarthe, [title]. [Proposed quote: René to approve.]
 
 Uruguay, a natural venue for financial innovation
 
 Uruguay has had a dedicated legal framework for virtual assets since September 2024, with Law No. 20,345, complemented in 2026 by Central Bank of Uruguay regulations. Its political stability and legal certainty make it a natural place for this conversation. Every summer, Punta del Este draws a growing community of founders, investors and technology leaders from Uruguay, Argentina and Brazil.
+
+"Uruguay has what this conversation needs: clear rules, institutions that talk to each other and a place where the region already meets. The Bienal wants to bring every player, public and private, together so that the conversation turns into projects," said Daiana Goldenberg, [title]. [Proposed quote: Daiana to approve.]
 
 ABOUT THE BIENAL
 Bienal Punta is a gathering held every two years in Punta del Este, Uruguay, where the region's capital, the people who regulate it and the people who build its infrastructure sit at the same table. Each edition has a theme: the first, Bienal Blockchain Punta, takes place on March 5–6, 2027, at the Atchugarry Museum of Contemporary Art (MACA) and Casa Manantial, and is devoted to stablecoins and payments, the tokenization of real-world assets, and agentic finance. It is produced by Both Ventures, with Casa Manantial as co-producer. More at bienalpunta.com.
@@ -36,13 +38,13 @@ Format: Two days. The Forum (Friday 5, private, by invitation) and the Summit (S
 Agenda: Stablecoins & Payments · RWA & Tokenization · Agentic Finance & Commerce
 Who it's for: Investors, regulators, financial institutions and the builders of Latin America's financial infrastructure
 How often: Every two years in Punta del Este. The theme changes with each edition: 2027 is blockchain
-Organised by: Both Ventures, with Casa Manantial as co-producer [René to confirm wording]
+Organised by: Both Ventures, with Casa Manantial as co-producer
 Tickets: Waitlist at bienalpunta.com
 Social: Instagram and X: @bienalpunta
-Press: prensa@bienalpunta.com [inbox to be created; fallback info@bienalpunta.com]
+Press: info@bienalpunta.com
 
 PRESS CONTACT
-Email: prensa@bienalpunta.com
+Email: info@bienalpunta.com
 Phone and WhatsApp: [press number: Lola to set]
 Contact: [Name of the press contact, Arco]
 Website: bienalpunta.com
