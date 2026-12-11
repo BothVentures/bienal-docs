@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Bienal Blockchain Punta 2027 · Sala de prensa · Press room</title>
+<meta name="description" content="Sala de prensa de la Bienal Blockchain Punta 2027: gacetilla, datos, texto institucional, logos, fotos, acreditación y contacto de prensa.">
+<meta name="claude:search" content="Sala de prensa de la Bienal Blockchain Punta 2027: gacetilla, datos, texto institucional, logos, fotos, acreditación y contacto de prensa.">
+<meta property="og:title" content="Bienal Blockchain Punta 2027 · Sala de prensa">
+<meta property="og:description" content="Sala de prensa de la Bienal Blockchain Punta 2027: gacetilla, datos, texto institucional, logos, fotos, acreditación y contacto de prensa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;900&family=Handjet:wght@400..900&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap">
+<style>
+/* ======================================================================
+   Bienal Punta — superficie de herramienta (reportes · tableros) · V0.1.0
+   Sobre los tokens «Hyper-Neo-Class» (marca/_engine/tokens.hnc.css).
+   La mesa gris, la ficha blanca de radio grande, la cifra en Handjet,
+   la ficha teñida con el papel con tintas y grano, todo gráfico en trama
+   de puntos, mono para lo que informa. Referencia: _refs/ui-superpower.
+   ====================================================================== */
+:root{
+  color-scheme: light;
+  /* tintas HNC */
+  --paper:#FFFFFF; --void:#12140F; --campo:#6B6C5C; --quiet:#1D2016; --paper-d:#D8D8D2; --crema:#F2EDE4;
+  --c-peri:#969DDA; --c-tan:#C6AB7E; --c-red:#E8503F; --c-sage:#9FB185;
+  /* la superficie de herramienta */
+  --mesa:#E7E7E2;            /* 06 · la mesa: el gris sobre el que se apoyan las fichas */
+  --ficha:var(--paper);      /* la ficha */
+  --ficha-2:#F3F3EF;         /* la ficha dentro de la ficha */
+  --tinta:var(--void);
+  --tinta-2:var(--campo);
+  --tinta-3:rgba(18,20,15,.5);
+  --edge:rgba(18,20,15,.07);
+  --trama:rgba(18,20,15,.16); /* el punto vacío de la trama */
+  --sombra:0 1px 2px rgba(18,20,15,.04), 0 14px 36px rgba(18,20,15,.07);
+  --sombra-shell:0 2px 4px rgba(18,20,15,.05), 0 24px 60px rgba(18,20,15,.12);
+  --r-shell:28px; --r-card:18px; --r-tile:12px; --r-pill:999px;
+  --disp:"Archivo","Helvetica Neue",Arial,sans-serif;
+  --pixel:"Handjet","Archivo",monospace;
+  --tema:"Instrument Serif",Georgia,serif;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --s-1:4px; --s-2:8px; --s-3:12px; --s-4:16px; --s-5:24px; --s-6:32px; --s-7:48px;
+  --cell:10px;               /* la celda de la trama de datos */
+  --ease:cubic-bezier(.22,.61,.36,1);
+  --grano:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .22 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+html.noche{
+  color-scheme: dark;
+  --mesa:#0C0E09; --ficha:#1D2016; --ficha-2:#12140F;
+  --tinta:#F2EDE4; --tinta-2:#B9BAAE; --tinta-3:rgba(242,237,228,.5);
+  --edge:rgba(242,237,228,.09); --trama:rgba(242,237,228,.18);
+  --sombra:0 1px 2px rgba(0,0,0,.3), 0 14px 36px rgba(0,0,0,.35);
+  --sombra-shell:0 24px 60px rgba(0,0,0,.5);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--mesa);color:var(--tinta);font-family:var(--disp);font-weight:400;font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:inherit}
+code{font-family:var(--mono);font-size:.86em;background:var(--ficha-2);padding:.1em .4em;border-radius:6px}
+h1,h2,h3,h4,p,ul,ol{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(14px,3vw,36px)}
+
+/* ---------- voces ---------- */
+.k{display:block;font-family:var(--mono);font-weight:600;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--tinta-2)}
+.num{font-family:var(--pixel);font-weight:800;line-height:.86;letter-spacing:.02em;font-variant-numeric:tabular-nums}
+.num.xl{font-size:clamp(64px,9vw,128px)}
+.num.lg{font-size:clamp(44px,5.4vw,72px)}
+.num.md{font-size:clamp(30px,3.4vw,44px)}
+.num.sm{font-size:24px}
+.body{font-size:15px;line-height:1.5;max-width:62ch}
+.lead{font-size:clamp(17px,1.7vw,21px);line-height:1.35;font-weight:600;letter-spacing:-.008em;max-width:46ch}
+.mut{color:var(--tinta-2)}
+.small{font-size:13px;line-height:1.45}
+.ser{font-family:var(--tema);font-style:italic;font-weight:400;letter-spacing:-.01em}
+h2,h3{letter-spacing:-.02em}
+.h{font-weight:900;text-transform:uppercase;line-height:.96;letter-spacing:-.025em;font-size:clamp(28px,4vw,52px);text-wrap:balance}
+.h em{font-family:var(--tema);font-style:italic;font-weight:400;text-transform:none;letter-spacing:-.012em;font-size:1.28em;line-height:.86}
+.t{font-weight:900;font-size:clamp(17px,1.6vw,21px);line-height:1.1;letter-spacing:-.02em}
+
+/* ---------- la barra ---------- */
+.bar{position:sticky;top:12px;z-index:30;margin:12px auto 0;max-width:1240px;padding:0 clamp(10px,3vw,36px)}
+.bar .shell{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:var(--s-3);background:color-mix(in srgb,var(--ficha) 86%,transparent);backdrop-filter:saturate(1.3) blur(18px);-webkit-backdrop-filter:saturate(1.3) blur(18px);border-radius:var(--r-pill);padding:8px 10px 8px 16px;box-shadow:var(--sombra)}
+.lock{display:inline-flex;align-items:baseline;gap:.3em;text-decoration:none;white-space:nowrap}
+.lock .p{font-family:var(--pixel);font-weight:800;font-size:22px;letter-spacing:.04em;line-height:1}
+.lock .s{font-family:var(--tema);font-style:italic;font-size:24px;line-height:1}
+.lock .pie{font-family:var(--mono);font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--tinta-2);margin-left:.8em}
+.nav{display:flex;gap:4px;overflow:auto;scrollbar-width:none;justify-self:center}
+.nav::-webkit-scrollbar{display:none}
+.nav a{font-family:var(--mono);font-weight:600;font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;padding:9px 12px;border-radius:var(--r-pill);color:var(--tinta-2);white-space:nowrap;transition:background .2s var(--ease),color .2s var(--ease)}
+.nav a:hover,.nav a[aria-current]{background:var(--ficha-2);color:var(--tinta)}
+.right{display:flex;align-items:center;gap:8px}
+.ord{font-family:var(--pixel);font-weight:800;font-size:18px;letter-spacing:.04em;color:var(--tinta-2);white-space:nowrap}
+.tog{appearance:none;border:0;background:var(--tinta);color:var(--mesa);width:36px;height:36px;border-radius:50%;cursor:pointer;display:grid;place-items:center;font-family:var(--mono);font-size:.6rem;font-weight:600;letter-spacing:.06em}
+@media(max-width:860px){.bar .shell{grid-template-columns:auto auto}.nav{display:none}.lock .pie{display:none}}
+
+/* ---------- fichas ---------- */
+.ficha{background:var(--ficha);border-radius:var(--r-card);padding:clamp(16px,2.2vw,26px);box-shadow:var(--sombra);position:relative;overflow:hidden;min-width:0}
+.ficha.shell{border-radius:var(--r-shell);padding:clamp(18px,2.6vw,32px)}
+.tile{background:var(--ficha-2);border-radius:var(--r-tile);padding:14px 16px;min-width:0}
+.tinta{color:var(--void);isolation:isolate}
+.tinta::before{content:"";position:absolute;inset:0;z-index:-1;background-color:#F6F6F2;background-blend-mode:multiply,normal,normal,normal,normal}
+.tinta--sage::before{background-image:var(--grano),radial-gradient(70% 70% at 0% 100%, color-mix(in srgb,var(--c-sage) 92%,transparent), color-mix(in srgb,var(--c-sage) 40%,transparent) 45%, transparent 80%),radial-gradient(60% 60% at 100% 0%, color-mix(in srgb,var(--c-tan) 70%,transparent), transparent 70%)}
+.tinta--peri::before{background-image:var(--grano),radial-gradient(70% 70% at 0% 0%, color-mix(in srgb,var(--c-peri) 92%,transparent), color-mix(in srgb,var(--c-peri) 40%,transparent) 45%, transparent 80%),radial-gradient(60% 60% at 100% 100%, color-mix(in srgb,var(--c-sage) 60%,transparent), transparent 70%)}
+.tinta--tan::before{background-image:var(--grano),radial-gradient(70% 70% at 100% 100%, color-mix(in srgb,var(--c-tan) 92%,transparent), color-mix(in srgb,var(--c-tan) 40%,transparent) 45%, transparent 80%),radial-gradient(55% 55% at 0% 0%, color-mix(in srgb,var(--c-peri) 50%,transparent), transparent 70%)}
+.tinta--red::before{background-image:var(--grano),radial-gradient(70% 70% at 100% 0%, color-mix(in srgb,var(--c-red) 70%,transparent), color-mix(in srgb,var(--c-red) 26%,transparent) 45%, transparent 80%),radial-gradient(55% 55% at 0% 100%, color-mix(in srgb,var(--c-tan) 60%,transparent), transparent 70%)}
+.tinta--papel::before{background-image:var(--grano),
+  radial-gradient(52% 56% at 0% 0%, color-mix(in srgb,var(--c-peri) 62%,transparent), transparent 72%),
+  radial-gradient(50% 52% at 100% 0%, color-mix(in srgb,var(--c-tan) 60%,transparent), transparent 74%),
+  radial-gradient(50% 50% at 0% 100%, color-mix(in srgb,var(--c-sage) 60%,transparent), transparent 74%),
+  radial-gradient(40% 42% at 100% 100%, color-mix(in srgb,var(--c-red) 36%,transparent), transparent 72%)}
+.tinta .k{color:rgba(18,20,15,.62)}
+.tinta .mut{color:rgba(18,20,15,.66)}
+.tinta code{background:rgba(255,255,255,.55)}
+.trama-pie{position:relative;padding-bottom:88px}
+.trama-pie::after{content:"";position:absolute;top:auto;left:6%;right:6%;bottom:0;height:56px;z-index:0;background-image:radial-gradient(circle,var(--trama) 1.5px,transparent 1.7px);background-size:11px 11px;-webkit-mask-image:linear-gradient(to top,#000 10%,transparent);mask-image:linear-gradient(to top,#000 10%,transparent);pointer-events:none}
+.tinta.trama-pie::after{background-image:radial-gradient(circle,rgba(18,20,15,.5) 1.5px,transparent 1.7px)}
+
+/* ---------- pastillas e insignias ---------- */
+.pill{display:inline-flex;align-items:center;gap:.5em;font-family:var(--mono);font-weight:600;font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;padding:6px 11px;border-radius:var(--r-pill);background:var(--ficha-2);color:var(--tinta);line-height:1;white-space:nowrap}
+.pill i{width:7px;height:7px;border-radius:50%;background:currentColor;opacity:.75}
+.pill--sage{background:color-mix(in srgb,var(--c-sage) 42%,var(--ficha));color:var(--void)}
+.pill--peri{background:color-mix(in srgb,var(--c-peri) 42%,var(--ficha));color:var(--void)}
+.pill--tan{background:color-mix(in srgb,var(--c-tan) 46%,var(--ficha));color:var(--void)}
+.pill--red{background:color-mix(in srgb,var(--c-red) 36%,var(--ficha));color:var(--void)}
+.pill--void{background:var(--tinta);color:var(--mesa)}
+.pills{display:flex;flex-wrap:wrap;gap:6px}
+.sello{display:inline-block;font-family:var(--mono);font-weight:700;font-size:.54rem;letter-spacing:.08em;text-transform:uppercase;background:var(--void);color:var(--crema);padding:4px 7px;border-radius:4px}
+.ins{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--tinta);color:var(--mesa);font-family:var(--pixel);font-weight:800;font-size:18px;line-height:1}
+.tinta .ins{background:var(--void);color:var(--crema)}
+
+/* ---------- retícula ---------- */
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--s-3)}
+.c3{grid-column:span 3}.c4{grid-column:span 4}.c5{grid-column:span 5}.c6{grid-column:span 6}.c7{grid-column:span 7}.c8{grid-column:span 8}.c12{grid-column:span 12}
+@media(max-width:980px){.c3,.c4{grid-column:span 6}.c5,.c7,.c8{grid-column:span 12}}
+@media(max-width:620px){.c3,.c4,.c6{grid-column:span 12}}
+.tiles{display:grid;gap:8px}
+.tiles.n2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tiles.n3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.tiles.n4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.tiles.n5{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media(max-width:860px){.tiles.n4,.tiles.n5{grid-template-columns:repeat(2,minmax(0,1fr))}.tiles.n3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.tiles.n2,.tiles.n3,.tiles.n4,.tiles.n5{grid-template-columns:1fr}}
+.stack{display:grid;gap:var(--s-3)}
+
+/* ---------- secciones ---------- */
+section{padding:clamp(28px,4.5vw,56px) 0 0}
+section:last-of-type{padding-bottom:clamp(28px,4.5vw,56px)}
+.cab{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:var(--s-4);margin-bottom:var(--s-4);padding:0 6px}
+.cab .ord{font-size:clamp(26px,3vw,40px);color:var(--tinta)}
+.cab .k{margin-bottom:6px}
+.cab p{margin-top:10px}
+
+/* ---------- hero ---------- */
+.hero{padding-top:clamp(28px,5vw,64px)}
+.hero .h{font-size:clamp(34px,5.4vw,72px);max-width:14ch}
+.kpi{display:grid;gap:6px;align-content:space-between}
+.kpi .u{font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+.delta{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:.62rem;letter-spacing:.08em;text-transform:uppercase}
+
+/* ---------- trama de datos (svg) ---------- */
+.dots{display:block;width:100%}
+.dotrow{display:grid;grid-template-columns:9em minmax(0,1fr) 3em;align-items:center;gap:12px;padding:7px 0}
+.dotrow+.dotrow{border-top:1px solid var(--edge)}
+.dotrow .lab{font-weight:600;font-size:13px;line-height:1.2}
+.dotrow .n{font-family:var(--pixel);font-weight:800;font-size:22px;text-align:right;line-height:1}
+@media(max-width:600px){.dotrow{grid-template-columns:7em minmax(0,1fr) 2.6em}.dotrow .lab{font-size:12px}}
+.legend{display:flex;flex-wrap:wrap;gap:14px;margin-top:10px;font-family:var(--mono);font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;color:var(--tinta-2)}
+.legend i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:middle}
+
+/* ---------- funnel ---------- */
+.funnel{display:grid;gap:6px}
+.funnel .st{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:14px;padding:10px 16px;border-radius:var(--r-tile);background:var(--ficha-2);margin-inline:auto;width:var(--w)}
+.funnel .st .num{font-size:clamp(26px,2.8vw,36px)}
+.funnel .st .l{font-size:13px;line-height:1.25;font-weight:600}
+.funnel .st.ink{background:var(--tinta);color:var(--mesa)}
+@media(max-width:620px){.funnel .st{width:100%}}
+
+/* ---------- tablas ---------- */
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;font-family:var(--mono);font-weight:600;font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--tinta-2);padding:0 10px 10px;border-bottom:1px solid var(--edge)}
+td{padding:12px 10px;border-bottom:1px solid var(--edge);vertical-align:top;line-height:1.4}
+tr:last-child td{border-bottom:0}
+td.r,th.r{text-align:right}
+td .num{font-size:22px}
+@media(max-width:640px){.rwd thead{display:none}.rwd tr{display:grid;gap:4px;padding:12px 0;border-bottom:1px solid var(--edge)}.rwd td{display:block;border:0;padding:0}.rwd td[data-l]::before{content:attr(data-l);display:block;font-family:var(--mono);font-size:.58rem;letter-spacing:.12em;text-transform:uppercase;color:var(--tinta-2);margin-bottom:2px}.rwd td.r{text-align:left}}
+
+/* ---------- listas ---------- */
+.lst{list-style:none;display:grid;gap:8px}
+.lst li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:start;font-size:14px;line-height:1.4}
+.lst .ck{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:900;flex:none;margin-top:1px}
+.lst .ck.ok{background:color-mix(in srgb,var(--c-sage) 60%,var(--ficha));color:var(--void)}
+.lst .ck.todo{background:var(--ficha-2);border:1.5px solid var(--edge)}
+.who{font-family:var(--mono);font-weight:600;font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--tinta-2);margin-right:.5em}
+
+/* ---------- secuencia ---------- */
+.seq{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.seq .step{position:relative}
+.seq .step .d{font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--tinta-2);margin-bottom:8px}
+.seq .step .num{font-size:30px;margin-bottom:8px}
+@media(max-width:860px){.seq{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.seq{grid-template-columns:1fr}}
+
+/* ---------- pie ---------- */
+footer{padding:clamp(28px,4vw,48px) 0 40px}
+footer .shell{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:var(--s-5);align-items:center}
+.eds{display:inline-flex;gap:2px}
+.eds li{list-style:none;display:grid;gap:2px;padding:8px 12px;background:var(--ficha-2);font-family:var(--mono);font-size:.5rem;letter-spacing:.1em;text-transform:uppercase;color:var(--tinta-2)}
+.eds li:first-child{border-radius:var(--r-tile) 0 0 var(--r-tile);background:var(--tinta);color:var(--mesa)}
+.eds li:last-child{border-radius:0 var(--r-tile) var(--r-tile) 0}
+.eds li b{font-family:var(--pixel);font-weight:800;font-size:20px;letter-spacing:.04em;line-height:1;color:inherit}
+@media(max-width:700px){footer .shell{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:no-preference){.dots circle{transition:fill .4s var(--ease)}}
+/* ---------- propios de esta pieza ---------- */
+.rr{display:grid;grid-template-columns:6.6em minmax(0,1fr) 4.4em;align-items:center;gap:12px;padding:8px 0}
+.rr+.rr{border-top:1px solid var(--edge)}
+.rr .lab{font-family:var(--mono);font-weight:600;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase}
+.rr .n{font-family:var(--pixel);font-weight:800;font-size:22px;text-align:right;line-height:1}
+.rr .n small{display:block;font-family:var(--mono);font-size:.5rem;letter-spacing:.1em;font-weight:600;color:var(--tinta-2);margin-top:3px}
+.rr .nt{grid-column:2/4;font-size:12px;line-height:1.35;color:var(--tinta-2);margin-top:-4px}
+.gate,.pause{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:8px 0;padding:12px 14px;border-radius:var(--r-tile);background:var(--ficha-2);font-size:13px;line-height:1.4}
+.pause{background:transparent;border:1.5px dashed var(--edge);justify-content:center;font-family:var(--mono);font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;color:var(--tinta-2)}
+@media(max-width:600px){.rr{grid-template-columns:5.4em minmax(0,1fr) 3.4em}}
+.opt .num{font-size:clamp(40px,4.4vw,58px)}
+.opt .cost{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;align-items:end}
+.opt .cost .u{font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--tinta-2);font-weight:600;padding-bottom:6px}
+.lst{padding:0;margin:0}
+.col-top{align-self:start;align-content:start}
+.col-top>.ficha{align-content:start}
+.lst .ck.no{background:var(--ficha-2);color:var(--tinta-2)}
+.tinta .lst .ck.no{background:rgba(255,255,255,.55)}
+/* ---------- sumados por «Plan 360» (2026-12-09): secuencia de 4 columnas, bloque de código y arreglos de móvil (stack, pastillas, nav, barra, anclas) ---------- */
+.seq.n4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:860px){.seq.n4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.seq.n4{grid-template-columns:1fr}}
+pre{font-family:var(--mono);font-size:12px;line-height:1.5;background:var(--ficha-2);padding:14px 16px;border-radius:var(--r-tile);overflow:auto;margin:0;white-space:pre}
+.tinta pre{background:rgba(255,255,255,.55)}
+.stack{grid-template-columns:minmax(0,1fr)}
+code{overflow-wrap:anywhere}
+@media(max-width:480px){.pill{white-space:normal;line-height:1.25}}
+@media(max-width:380px){footer .lock{flex-wrap:wrap;white-space:normal}}
+.nav{max-width:100%}
+.bar .right{justify-self:end}
+.seq .step .num{display:block}
+section[id]{scroll-margin-top:96px}
+
+/* ---------- propios de la sala de prensa ---------- */
+.previa{background:#F4E38A;color:#12140F;font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600;text-align:center;padding:9px 14px}
+mark.falta{background:#F4E38A;color:#12140F;padding:0 .25em;border-radius:3px}
+html.final mark.falta{background:transparent;padding:0}
+html[lang=es] .L[data-l=en], html[lang=en] .L[data-l=es]{display:none}
+html[lang=es] [data-only=en], html[lang=en] [data-only=es]{display:none}
+.lng{appearance:none;border:0;background:var(--ficha-2);color:var(--tinta);height:36px;padding:0 12px;border-radius:var(--r-pill);cursor:pointer;font-family:var(--mono);font-weight:600;font-size:.62rem;letter-spacing:.12em}
+.lng b{color:var(--tinta)} .lng span{color:var(--tinta-3)}
+.btn{display:inline-flex;align-items:center;gap:.5em;appearance:none;border:0;cursor:pointer;background:var(--tinta);color:var(--mesa);font-family:var(--mono);font-weight:600;font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;padding:13px 18px;border-radius:var(--r-pill);text-decoration:none;justify-content:center}
+.tinta .btn{background:var(--void);color:var(--crema)}
+a.pill,button.pill{text-decoration:none;cursor:pointer;border:0}
+a.pill:hover,button.pill:hover{background:var(--tinta);color:var(--mesa)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.prosa .gt{font-weight:900;text-transform:uppercase;font-size:clamp(24px,2.8vw,36px);line-height:1;letter-spacing:-.02em;text-wrap:balance}
+.body-l{font-size:16px;line-height:1.6;max-width:68ch}
+.body-l p,.body-l ul{margin:0 0 14px} .body-l ul{padding-left:20px} .body-l li{margin-bottom:6px}
+.kv th{width:11em;font-family:var(--mono);font-weight:600;font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--tinta-2);border-bottom:1px solid var(--edge);padding:13px 10px;vertical-align:top}
+.kv td{font-size:15px}
+.kv tr:last-child th{border-bottom:0}
+.kit-l{list-style:none;padding:0;margin:0;display:grid;gap:6px;font-size:13px}
+.kit-l li{display:grid;grid-template-columns:6.5em 1fr;gap:8px;padding-top:6px;border-top:1px solid rgba(18,20,15,.12)}
+.kit-l b{font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;padding-top:2px}
+.tinta .kv th{color:rgba(18,20,15,.62)}
+@media(max-width:640px){.kv tr{display:grid;gap:4px;padding:12px 0;border-bottom:1px solid var(--edge)}.kv th,.kv td{display:block;border:0;padding:0;width:auto}}
+.k.sub{margin:4px 6px 10px}
+.logos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s-3);margin-bottom:var(--s-5)}
+.sw{display:grid;grid-template-columns:1fr 1fr;border-radius:var(--r-tile);overflow:hidden}
+.sw>div{display:grid;place-items:center;aspect-ratio:4/3;padding:12%}
+.sw-c{background:#F6F6F2} .sw-o{background:#12140F}
+.sw img{max-width:100%;max-height:100%;object-fit:contain}
+.fotos{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:var(--s-3)}
+.foto{margin:0;gap:10px;align-content:start}
+.foto img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:var(--r-tile)}
+.foto .cred{display:block;margin-top:6px}
+.foto .cred .k{display:inline;margin-right:.6em}
+.ph{aspect-ratio:3/2;border-radius:var(--r-tile);display:grid;place-items:center;background-image:radial-gradient(circle,var(--trama) 1.5px,transparent 1.7px);background-size:11px 11px;border:1.5px dashed var(--edge)}
+details.tile summary{cursor:pointer;list-style:none;font-size:15px}
+details.tile summary::-webkit-details-marker{display:none}
+details.tile summary::after{content:"+";float:right;font-family:var(--mono);color:var(--tinta-2)}
+details.tile[open] summary::after{content:"–"}
+details.tile p{margin-top:8px}
+.mail{font-weight:900;font-size:clamp(24px,3.4vw,44px);letter-spacing:-.02em;text-decoration:none;overflow-wrap:anywhere;line-height:1}
+@media(max-width:860px){.logos{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="previa" data-only="es">Vista previa interna. No circular: lo marcado en amarillo falta.</div><div class="previa" data-only="en">Internal preview. Do not circulate: anything highlighted is missing.</div>
+<div class="bar"><div class="shell">
+  <a class="lock" href="#top" aria-label="Bienal Punta"><span class="p">BIENAL</span><span class="s">Punta</span><span class="pie" data-only="es">Sala de prensa</span><span class="pie" data-only="en">Press room</span></a>
+  <nav class="nav" aria-label="Secciones"><a href="#s01-es" data-only="es">Gacetilla</a><a href="#s02-es" data-only="es">Datos</a><a href="#s03-es" data-only="es">Sobre</a><a href="#s04-es" data-only="es">Descargas</a><a href="#s05-es" data-only="es">Cobertura</a><a href="#s06-es" data-only="es">Contacto</a><a href="#s01-en" data-only="en">Release</a><a href="#s02-en" data-only="en">Facts</a><a href="#s03-en" data-only="en">About</a><a href="#s04-en" data-only="en">Downloads</a><a href="#s05-en" data-only="en">Coverage</a><a href="#s06-en" data-only="en">Contact</a></nav>
+  <div class="right"><button class="lng" id="lng" type="button" aria-label="Idioma / Language"><b data-only="es">ES</b><span data-only="en">ES</span> / <b data-only="en">EN</b><span data-only="es">EN</span></button><button class="tog" id="tog" type="button" aria-pressed="false" title="Modo noche">◐</button></div>
+</div></div>
+<main class="wrap" id="top">
+
+<div class="L" data-l="es">
+<section class="hero" id="inicio-es">
+  <div class="grid">
+    <div class="c7 stack">
+      <div class="ficha shell stack" style="gap:18px">
+        <span class="k">Bienal Punta · Sala de prensa</span>
+        <h1 class="h">Bienal Blockchain <em>Punta</em> 2027</h1>
+        <p class="lead">Todo lo que hace falta para escribir sobre la primera edición: la gacetilla, los datos, el texto institucional, logos y fotos con su crédito, y cómo acreditarse.</p>
+      </div>
+      <div class="tiles n3">
+        <div class="ficha kpi"><span class="k">Fecha</span><span class="num md">5–6 MAR</span><span class="small mut">2027 · Punta del Este</span></div>
+        <div class="ficha kpi"><span class="k">La Cumbre</span><span class="num md">600</span><span class="small mut">asistentes, sábado 6</span></div>
+        <div class="ficha kpi"><span class="k">Jornadas</span><span class="num md">2</span><span class="small mut">el Foro y la Cumbre</span></div>
+      </div>
+    </div>
+    <div class="c5 stack">
+      <div class="ficha shell tinta tinta--papel stack" style="gap:14px;min-height:300px;align-content:start">
+        <span class="k">El kit completo</span>
+        <span class="num lg">ZIP</span>
+        <p class="small">Gacetilla en PDF y TXT (ES + EN), ficha de datos, logos en SVG y PNG (negro y blanco) y fotos en alta con su crédito.</p>
+        <ul class="kit-l"><li><b>gacetilla/</b><span>PDF y TXT, español e inglés</span></li><li><b>logos/</b><span>3 versiones · SVG y PNG · negro y blanco</span></li><li><b>fotos/</b><span>fotos en alta + créditos</span></li><li><b>LEEME</b><span>qué hay y cómo usarlo</span></li></ul>
+        <div><a class="btn" download href="kit/bienal-blockchain-punta-2027_kit-de-prensa_v0.1.0.zip">Bajar el kit (ZIP) ↓</a> <span class="small mut" style="margin-left:6px">3 MB</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="s01-es">
+  <div class="cab"><div><span class="k">01 · Gacetilla</span><h2 class="h">La <em>gacetilla</em></h2><p class="body mut">El comunicado de lanzamiento, para copiar o bajar.</p></div><span class="ord">01</span></div>
+  <div class="grid">
+    <article class="c8 ficha shell stack prosa" style="gap:14px" id="gac-es">
+      <h3 class="gt">Punta del Este será sede de la primera Bienal Blockchain</h3>
+      <p class="lead">El 5 y 6 de marzo de 2027, Punta del Este recibe la primera edición de la Bienal Blockchain Punta, un encuentro que reúne a inversores, reguladores y a quienes diseñan la infraestructura financiera de la región. Tendrá un foro privado, por invitación, y una cumbre abierta para 600 asistentes.</p>
+      <div class="body-l"><p><b>Punta del Este, <mark class="falta">fecha de publicación</mark>.</b> La Bienal se realiza en el Museo de Arte Contemporáneo Atchugarry (MACA) y en Casa Manantial. Busca abrir el diálogo entre los actores financieros, tecnológicos e institucionales de América Latina en un momento en que las reglas se están escribiendo: el registro de proveedores de servicios de activos virtuales del Banco Central del Uruguay cierra el 31 de marzo de 2027, el mismo mes del encuentro.</p>
+<p>La primera edición tiene dos jornadas:</p>
+<ul>
+<li><strong>El Foro</strong>, el viernes 5 de marzo en el MACA: un encuentro privado para autoridades regulatorias, instituciones financieras y referentes del ecosistema blockchain de la región.</li>
+<li><strong>La Cumbre</strong>, el sábado 6 de marzo: una conferencia abierta para 600 asistentes, con empresarios, emprendedores, inversores y líderes de la industria.</li>
+</ul>
+<p>El programa se completa con cenas privadas, actividades de networking y eventos paralelos entre el 4 y el 6 de marzo en Punta del Este.</p>
+<p><strong>Los temas de la agenda</strong></p>
+<ul>
+<li><strong>Stablecoins &amp; Payments:</strong> la evolución de los pagos en América Latina, la adopción de monedas estables y sus desafíos regulatorios.</li>
+<li><strong>RWA &amp; Tokenization:</strong> cómo la tecnología blockchain permite representar activos del mundo real.</li>
+<li><strong>Agentic Finance &amp; Commerce:</strong> la convergencia entre inteligencia artificial y blockchain, y la infraestructura para que agentes de software hagan transacciones de forma autónoma.</li>
+</ul>
+<p>En las próximas semanas se anunciarán los primeros oradores, nacionales e internacionales.</p>
+<p><mark class="falta">Cita de René Labarthe, dos frases: la proponen Paula y Lola, René la reescribe o la firma.</mark></p>
+<p><strong>Uruguay, un escenario para la innovación financiera</strong></p>
+<p>Uruguay tiene un marco legal específico para los activos virtuales desde septiembre de 2024, con la Ley N.º 20.345, complementado en 2026 por la normativa del Banco Central del Uruguay. Su estabilidad política y su seguridad jurídica lo hacen un lugar natural para este diálogo. Punta del Este reúne cada verano a una comunidad creciente de emprendedores, inversores y referentes de la tecnología de Uruguay, Argentina y Brasil.</p></div>
+    </article>
+    <aside class="c4 stack col-top">
+      <div class="ficha stack" style="gap:10px">
+        <span class="k">01 · Gacetilla</span>
+        <button class="btn cp" type="button" data-copy="gac-es">Copiar texto</button>
+        <div class="pills"><a class="pill" download href="kit/gacetilla/bienal-punta-2027_gacetilla-lanzamiento_es.pdf">PDF</a><a class="pill" download href="kit/gacetilla/bienal-punta-2027_gacetilla-lanzamiento_es.txt">TXT</a></div>
+      </div>
+      <div class="ficha stack" style="gap:10px">
+        <span class="k">English</span>
+        <div class="pills"><button class="pill sw-lang" type="button" data-to="en">English →</button><a class="pill" download href="kit/gacetilla/bienal-punta-2027_press-release-launch_en.pdf">PDF</a></div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section id="s02-es">
+  <div class="cab"><div><span class="k">02 · Datos</span><h2 class="h">Los <em>datos</em></h2><p class="body mut">La ficha técnica y por qué es noticia.</p></div><span class="ord">02</span></div>
+  <div class="grid">
+    <div class="c12 ficha shell"><table class="rwd kv"><tbody><tr><th scope="row">Qué</th><td>Bienal Blockchain Punta 2027, primera edición</td></tr><tr><th scope="row">Cuándo</th><td>5 y 6 de marzo de 2027, con actividades del 4 al 6</td></tr><tr><th scope="row">Dónde</th><td>Punta del Este, Uruguay. Museo de Arte Contemporáneo Atchugarry (MACA) y Casa Manantial</td></tr><tr><th scope="row">Formato</th><td>Dos jornadas. El Foro (viernes 5, privado, por invitación) y la Cumbre (sábado 6, abierta, 600 asistentes)</td></tr><tr><th scope="row">Agenda</th><td>Stablecoins &amp; Payments · RWA &amp; Tokenization · Agentic Finance &amp; Commerce</td></tr><tr><th scope="row">Para quién</th><td>Inversores, reguladores, instituciones financieras y quienes construyen la infraestructura financiera de América Latina</td></tr><tr><th scope="row">Cada cuánto</th><td>Cada dos años en Punta del Este. El tema cambia con cada edición: el de 2027 es blockchain</td></tr><tr><th scope="row">Organiza</th><td>Both Ventures, con Casa Manantial como co-productor <mark class="falta">René confirma cómo se dice</mark></td></tr><tr><th scope="row">Entradas</th><td>Lista de espera en <a href="https://bienalpunta.com">bienalpunta.com</a></td></tr><tr><th scope="row">Redes</th><td>Instagram y X: @bienalpunta</td></tr><tr><th scope="row">Prensa</th><td><a href="mailto:prensa@bienalpunta.com">prensa@bienalpunta.com</a> <mark class="falta">casilla a crear; si no está el 16-dic, <a href="mailto:info@bienalpunta.com">info@bienalpunta.com</a></mark></td></tr></tbody></table></div>
+    <div class="c4 ficha tinta tinta--sage stack" style="gap:10px;align-content:start"><span class="ins">1</span><h3 class="t">Por qué ahora</h3><p class="small">El registro de proveedores de servicios de activos virtuales del Banco Central del Uruguay cierra el 31 de marzo de 2027, el mes de la Bienal. Las reglas de la región se están escribiendo en estos meses.</p></div><div class="c4 ficha tinta tinta--peri stack" style="gap:10px;align-content:start"><span class="ins">2</span><h3 class="t">Por qué Uruguay</h3><p class="small">Tiene ley propia de activos virtuales desde 2024 (Ley N.º 20.345), normativa del Banco Central desde 2026, estabilidad política y seguridad jurídica. Y Punta del Este junta cada verano a inversores y emprendedores de Uruguay, Argentina y Brasil.</p></div><div class="c4 ficha tinta tinta--tan stack" style="gap:10px;align-content:start"><span class="ins">3</span><h3 class="t">Por qué así</h3><p class="small">Dos capas: un foro privado, donde reguladores e instituciones hablan sin micrófono, y una cumbre abierta. Cada dos años, en un museo, con un tema por edición.</p></div>
+  </div>
+</section>
+
+<section id="s03-es">
+  <div class="cab"><div><span class="k">03 · Sobre la Bienal</span><h2 class="h">Texto <em>institucional</em></h2><p class="body mut">Para el pie de la nota. Dos largos.</p></div><span class="ord">03</span></div>
+  <div class="grid"><div class="c6 ficha stack" style="gap:12px;align-content:start"><div class="row"><span class="k">Corto · 52 palabras</span><button class="pill cp" type="button" data-copy="sobre-corto-es">Copiar texto</button></div><p class="body" id="sobre-corto-es">Bienal Punta es un encuentro que se hace cada dos años en Punta del Este, Uruguay, donde el capital de la región, quienes lo regulan y quienes construyen su infraestructura se sientan a la misma mesa. Su primera edición, la Bienal Blockchain Punta, es el 5 y 6 de marzo de 2027.</p></div><div class="c6 ficha stack" style="gap:12px;align-content:start"><div class="row"><span class="k">Largo · 102 palabras</span><button class="pill cp" type="button" data-copy="sobre-largo-es">Copiar texto</button></div><p class="body" id="sobre-largo-es">Bienal Punta es un encuentro que se hace cada dos años en Punta del Este, Uruguay, donde el capital de la región, quienes lo regulan y quienes construyen su infraestructura se sientan a la misma mesa. Cada edición tiene un tema: la primera, la Bienal Blockchain Punta, se realiza el 5 y 6 de marzo de 2027 en el Museo de Arte Contemporáneo Atchugarry (MACA) y en Casa Manantial, y está dedicada a las stablecoins y los pagos, la tokenización de activos reales y las finanzas agénticas. La produce Both Ventures, con Casa Manantial como co-productor. Más información en <a href="https://bienalpunta.com">bienalpunta.com</a>.</p></div></div>
+</section>
+
+<section id="s04-es">
+  <div class="cab"><div><span class="k">04 · Descargas</span><h2 class="h">Logos y <em>fotos</em></h2><p class="body mut">Logos en vector y PNG transparente; fotos en JPEG de alta resolución. Al publicar una foto, va su crédito.</p></div><span class="ord">04</span></div>
+  <span class="k sub">Logos</span>
+  <div class="logos"><div class="ficha logo-card stack"><div class="sw"><div class="sw-c"><img src="kit/logos/bienal-blockchain-punta_horizontal_negro.png" alt="Horizontal"></div><div class="sw-o"><img src="kit/logos/bienal-blockchain-punta_horizontal_blanco.png" alt=""></div></div><span class="t">Horizontal</span><div class="pills"><a class="pill" download href="kit/logos/bienal-blockchain-punta_horizontal_negro.svg">SVG · negro</a><a class="pill" download href="kit/logos/bienal-blockchain-punta_horizontal_negro.png">PNG · negro</a><a class="pill pill--void" download href="kit/logos/bienal-blockchain-punta_horizontal_blanco.svg">SVG · blanco</a><a class="pill pill--void" download href="kit/logos/bienal-blockchain-punta_horizontal_blanco.png">PNG · blanco</a></div></div><div class="ficha logo-card stack"><div class="sw"><div class="sw-c"><img src="kit/logos/bienal-blockchain-punta_apilado_negro.png" alt="Apilado"></div><div class="sw-o"><img src="kit/logos/bienal-blockchain-punta_apilado_blanco.png" alt=""></div></div><span class="t">Apilado</span><div class="pills"><a class="pill" download href="kit/logos/bienal-blockchain-punta_apilado_negro.svg">SVG · negro</a><a class="pill" download href="kit/logos/bienal-blockchain-punta_apilado_negro.png">PNG · negro</a><a class="pill pill--void" download href="kit/logos/bienal-blockchain-punta_apilado_blanco.svg">SVG · blanco</a><a class="pill pill--void" download href="kit/logos/bienal-blockchain-punta_apilado_blanco.png">PNG · blanco</a></div></div><div class="ficha logo-card stack"><div class="sw"><div class="sw-c"><img src="kit/logos/bienal-blockchain-punta_isotipo_negro.png" alt="Isotipo (las dunas)"></div><div class="sw-o"><img src="kit/logos/bienal-blockchain-punta_isotipo_blanco.png" alt=""></div></div><span class="t">Isotipo (las dunas)</span><div class="pills"><a class="pill" download href="kit/logos/bienal-blockchain-punta_isotipo_negro.svg">SVG · negro</a><a class="pill" download href="kit/logos/bienal-blockchain-punta_isotipo_negro.png">PNG · negro</a><a class="pill pill--void" download href="kit/logos/bienal-blockchain-punta_isotipo_blanco.svg">SVG · blanco</a><a class="pill pill--void" download href="kit/logos/bienal-blockchain-punta_isotipo_blanco.png">PNG · blanco</a></div></div></div>
+  <span class="k sub">Fotos</span>
+  <div class="fotos"><figure class="ficha foto stack"><a download href="kit/fotos/bienal-punta_maca-vista-aerea.jpg"><img src="kit/thumbs/bienal-punta_maca-vista-aerea.jpg" alt="El Museo de Arte Contemporáneo Atchugarry (MACA), sede del Foro, visto desde el aire."></a><figcaption class="small">El Museo de Arte Contemporáneo Atchugarry (MACA), sede del Foro, visto desde el aire.<span class="cred"><span class="k">Crédito</span>Cortesía MACA</span></figcaption><a class="pill" download href="kit/fotos/bienal-punta_maca-vista-aerea.jpg">JPG · 2000×1116</a></figure><figure class="ficha foto stack"><a download href="kit/fotos/bienal-punta_maca-exterior.jpg"><img src="kit/thumbs/bienal-punta_maca-exterior.jpg" alt="El MACA, en Manantiales, Punta del Este."></a><figcaption class="small">El MACA, en Manantiales, Punta del Este.<span class="cred"><span class="k">Crédito</span>Embajada de los Estados Unidos en Uruguay · dominio público</span></figcaption><a class="pill" download href="kit/fotos/bienal-punta_maca-exterior.jpg">JPG · 1285×1280</a></figure><figure class="ficha foto stack"><a download href="kit/fotos/bienal-punta_punta-del-este-peninsula.jpg"><img src="kit/thumbs/bienal-punta_punta-del-este-peninsula.jpg" alt="La península de Punta del Este."></a><figcaption class="small">La península de Punta del Este.<span class="cred"><span class="k">Crédito</span>Jimmy Baikovicius · CC BY-SA 2.0</span></figcaption><a class="pill" download href="kit/fotos/bienal-punta_punta-del-este-peninsula.jpg">JPG · 3600×1373</a></figure><div class="ficha foto falta-foto stack"><div class="ph"><span class="k">Casa Manantial</span></div><p class="small mut"><mark class="falta">Casa Manantial: las fotos llegan en los próximos días.</mark></p></div></div>
+</section>
+
+<section id="s05-es">
+  <div class="cab"><div><span class="k">05 · Cobertura</span><h2 class="h">Acreditación <em>y reglas</em></h2><p class="body mut">Qué se puede citar, cómo acreditarse, a quién pedir una entrevista.</p></div><span class="ord">05</span></div>
+  <div class="grid">
+    <div class="c7 ficha shell"><table class="rwd kv"><tbody><tr><th scope="row">Acreditación</th><td>Abierta hasta el viernes 26 de febrero de 2027. Se pide por mail a <a href="mailto:prensa@bienalpunta.com">prensa@bienalpunta.com</a> con nombre, medio, cargo, link a dos notas publicadas en los últimos seis meses y qué se piensa cubrir. Respuesta en cinco días hábiles. Una acreditación por persona.</td></tr><tr><th scope="row">La Cumbre</th><td>On the record. Se puede citar, grabar y fotografiar. Sala de prensa en el MACA el sábado 6.</td></tr><tr><th scope="row">El Foro y las cenas</th><td>Off the record. Se puede informar el tema y quiénes participaron como institución, nunca quién dijo qué.</td></tr><tr><th scope="row">Briefing</th><td>Encuentro online para la prensa acreditada el martes 2 de marzo de 2027.</td></tr><tr><th scope="row">Entrevistas</th><td>Se coordinan con <a href="mailto:prensa@bienalpunta.com">prensa@bienalpunta.com</a>. Las agendas de los oradores se confirman a medida que se anuncian.</td></tr></tbody></table></div>
+    <div class="c5 ficha stack col-top" style="gap:8px"><span class="k" style="margin-bottom:4px">Preguntas frecuentes</span><details class="tile"><summary class="t">¿Es un evento cripto?</summary><p class="small">Es un encuentro sobre la infraestructura financiera que se está construyendo con blockchain: pagos con monedas estables, tokenización de activos reales y agentes de software que operan con dinero. Le habla al sistema financiero y a sus reguladores, no solo a la industria cripto.</p></details><details class="tile"><summary class="t">¿Quiénes hablan?</summary><p class="small">Los primeros oradores se anuncian en las próximas semanas. Este kit se actualiza con cada anuncio.</p></details><details class="tile"><summary class="t">¿Por qué «Bienal»?</summary><p class="small">Porque se repite cada dos años en Punta del Este. «Blockchain» es el tema de la edición 2027; las siguientes pueden tener otro.</p></details><details class="tile"><summary class="t">¿Se puede ir?</summary><p class="small">La Cumbre es abierta, con cupo para 600 personas: hay lista de espera en <a href="https://bienalpunta.com">bienalpunta.com</a>. El Foro es por invitación.</p></details><details class="tile"><summary class="t">¿Hay fotos de las sedes?</summary><p class="small">Sí, en la sección Descargas, con su crédito. Las fotos de Casa Manantial llegan en los próximos días.</p></details></div>
+  </div>
+</section>
+
+<section id="s06-es">
+  <div class="cab"><div><span class="k">06 · Contacto</span><h2 class="h">Contacto de <em>prensa</em></h2><p class="body mut">Respondemos en el día.</p></div><span class="ord">06</span></div>
+  <div class="grid">
+    <div class="c7 ficha shell tinta tinta--sage stack" style="gap:16px">
+      <span class="k">Mail</span>
+      <a class="mail" href="mailto:prensa@bienalpunta.com">prensa@bienalpunta.com</a>
+      <div><a class="btn" href="mailto:prensa@bienalpunta.com?subject=Bienal%20Blockchain%20Punta%202027">Escribir a prensa →</a></div>
+    </div>
+    <div class="c5 ficha shell"><table class="rwd kv"><tbody><tr><th scope="row">Mail</th><td><a href="mailto:prensa@bienalpunta.com">prensa@bienalpunta.com</a></td></tr><tr><th scope="row">Teléfono y WhatsApp</th><td><mark class="falta">número de prensa: lo define Lola</mark></td></tr><tr><th scope="row">Responsable</th><td><mark class="falta">Nombre de quien atiende prensa, Arco</mark></td></tr><tr><th scope="row">Sitio</th><td><a href="https://bienalpunta.com">bienalpunta.com</a></td></tr></tbody></table></div>
+  </div>
+</section>
+</div>
+<div class="L" data-l="en">
+<section class="hero" id="inicio-en">
+  <div class="grid">
+    <div class="c7 stack">
+      <div class="ficha shell stack" style="gap:18px">
+        <span class="k">Bienal Punta · Press room</span>
+        <h1 class="h">Bienal Blockchain <em>Punta</em> 2027</h1>
+        <p class="lead">Everything you need to write about the first edition: the release, the facts, the boilerplate, logos and credited photos, and how to get accredited.</p>
+      </div>
+      <div class="tiles n3">
+        <div class="ficha kpi"><span class="k">Date</span><span class="num md">MAR 5–6</span><span class="small mut">2027 · Punta del Este</span></div>
+        <div class="ficha kpi"><span class="k">The Summit</span><span class="num md">600</span><span class="small mut">attendees, Saturday 6</span></div>
+        <div class="ficha kpi"><span class="k">Days</span><span class="num md">2</span><span class="small mut">the Forum and the Summit</span></div>
+      </div>
+    </div>
+    <div class="c5 stack">
+      <div class="ficha shell tinta tinta--papel stack" style="gap:14px;min-height:300px;align-content:start">
+        <span class="k">The full kit</span>
+        <span class="num lg">ZIP</span>
+        <p class="small">Release as PDF and TXT (EN + ES), fact sheet, logos in SVG and PNG (black and white) and high-resolution credited photos.</p>
+        <ul class="kit-l"><li><b>gacetilla/</b><span>PDF and TXT, English and Spanish</span></li><li><b>logos/</b><span>3 versions · SVG and PNG · black and white</span></li><li><b>fotos/</b><span>high-res photos + credits</span></li><li><b>README</b><span>what's inside and how to use it</span></li></ul>
+        <div><a class="btn" download href="kit/bienal-blockchain-punta-2027_kit-de-prensa_v0.1.0.zip">Download the kit (ZIP) ↓</a> <span class="small mut" style="margin-left:6px">3 MB</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="s01-en">
+  <div class="cab"><div><span class="k">01 · Press release</span><h2 class="h">The <em>release</em></h2><p class="body mut">The launch announcement, to copy or download.</p></div><span class="ord">01</span></div>
+  <div class="grid">
+    <article class="c8 ficha shell stack prosa" style="gap:14px" id="gac-en">
+      <h3 class="gt">Punta del Este to host the first Bienal Blockchain</h3>
+      <p class="lead">On March 5 and 6, 2027, Punta del Este, Uruguay, hosts the first edition of Bienal Blockchain Punta, a gathering of investors, regulators and the people designing the region&#x27;s financial infrastructure. It has a private, invitation-only forum and an open summit for 600 attendees.</p>
+      <div class="body-l"><p><b>Punta del Este, Uruguay, <mark class="falta">publication date</mark>.</b> The Bienal takes place at the Atchugarry Museum of Contemporary Art (MACA) and at Casa Manantial. It sets out to open a conversation between Latin America's financial, technology and institutional players at a moment when the rules are being written: the Central Bank of Uruguay's registry of virtual asset service providers closes on March 31, 2027, the same month as the gathering.</p>
+<p>The first edition has two days:</p>
+<ul>
+<li><strong>The Forum</strong>, Friday, March 5, at MACA: a private meeting for regulators, financial institutions and leaders of the region's blockchain ecosystem.</li>
+<li><strong>The Summit</strong>, Saturday, March 6: an open conference for 600 attendees, bringing together business leaders, founders, investors and industry leaders.</li>
+</ul>
+<p>The programme is completed by private dinners, networking and side events in Punta del Este from March 4 to 6.</p>
+<p><strong>The agenda</strong></p>
+<ul>
+<li><strong>Stablecoins &amp; Payments:</strong> how payments are changing in Latin America, the adoption of stablecoins and the regulatory challenges that come with them.</li>
+<li><strong>RWA &amp; Tokenization:</strong> how blockchain lets real-world assets be represented on-chain.</li>
+<li><strong>Agentic Finance &amp; Commerce:</strong> where artificial intelligence meets blockchain, and the infrastructure that lets software agents transact on their own.</li>
+</ul>
+<p>The first speakers, from Uruguay and abroad, will be announced in the coming weeks.</p>
+<p><mark class="falta">Quote from René Labarthe, two sentences.</mark></p>
+<p><strong>Uruguay, a natural venue for financial innovation</strong></p>
+<p>Uruguay has had a dedicated legal framework for virtual assets since September 2024, with Law No. 20,345, complemented in 2026 by Central Bank of Uruguay regulations. Its political stability and legal certainty make it a natural place for this conversation. Every summer, Punta del Este draws a growing community of founders, investors and technology leaders from Uruguay, Argentina and Brazil.</p></div>
+    </article>
+    <aside class="c4 stack col-top">
+      <div class="ficha stack" style="gap:10px">
+        <span class="k">01 · Press release</span>
+        <button class="btn cp" type="button" data-copy="gac-en">Copy text</button>
+        <div class="pills"><a class="pill" download href="kit/gacetilla/bienal-punta-2027_press-release-launch_en.pdf">PDF</a><a class="pill" download href="kit/gacetilla/bienal-punta-2027_press-release-launch_en.txt">TXT</a></div>
+      </div>
+      <div class="ficha stack" style="gap:10px">
+        <span class="k">Español</span>
+        <div class="pills"><button class="pill sw-lang" type="button" data-to="es">Español →</button><a class="pill" download href="kit/gacetilla/bienal-punta-2027_gacetilla-lanzamiento_es.pdf">PDF</a></div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section id="s02-en">
+  <div class="cab"><div><span class="k">02 · Facts</span><h2 class="h">The <em>facts</em></h2><p class="body mut">The fact sheet and why it is news.</p></div><span class="ord">02</span></div>
+  <div class="grid">
+    <div class="c12 ficha shell"><table class="rwd kv"><tbody><tr><th scope="row">What</th><td>Bienal Blockchain Punta 2027, first edition</td></tr><tr><th scope="row">When</th><td>March 5–6, 2027, with events from March 4 to 6</td></tr><tr><th scope="row">Where</th><td>Punta del Este, Uruguay. Atchugarry Museum of Contemporary Art (MACA) and Casa Manantial</td></tr><tr><th scope="row">Format</th><td>Two days. The Forum (Friday 5, private, by invitation) and the Summit (Saturday 6, open, 600 attendees)</td></tr><tr><th scope="row">Agenda</th><td>Stablecoins &amp; Payments · RWA &amp; Tokenization · Agentic Finance &amp; Commerce</td></tr><tr><th scope="row">Who it's for</th><td>Investors, regulators, financial institutions and the builders of Latin America's financial infrastructure</td></tr><tr><th scope="row">How often</th><td>Every two years in Punta del Este. The theme changes with each edition: 2027 is blockchain</td></tr><tr><th scope="row">Organised by</th><td>Both Ventures, with Casa Manantial as co-producer <mark class="falta">René to confirm wording</mark></td></tr><tr><th scope="row">Tickets</th><td>Waitlist at <a href="https://bienalpunta.com">bienalpunta.com</a></td></tr><tr><th scope="row">Social</th><td>Instagram and X: @bienalpunta</td></tr><tr><th scope="row">Press</th><td><a href="mailto:prensa@bienalpunta.com">prensa@bienalpunta.com</a> <mark class="falta">inbox to be created; fallback <a href="mailto:info@bienalpunta.com">info@bienalpunta.com</a></mark></td></tr></tbody></table></div>
+    <div class="c4 ficha tinta tinta--sage stack" style="gap:10px;align-content:start"><span class="ins">1</span><h3 class="t">Why now</h3><p class="small">The Central Bank of Uruguay's registry of virtual asset service providers closes on March 31, 2027, the month of the Bienal. The region's rules are being written right now.</p></div><div class="c4 ficha tinta tinta--peri stack" style="gap:10px;align-content:start"><span class="ins">2</span><h3 class="t">Why Uruguay</h3><p class="small">A dedicated virtual-asset law since 2024 (Law No. 20,345), Central Bank regulations since 2026, political stability and legal certainty. And every summer Punta del Este brings together investors and founders from Uruguay, Argentina and Brazil.</p></div><div class="c4 ficha tinta tinta--tan stack" style="gap:10px;align-content:start"><span class="ins">3</span><h3 class="t">Why this format</h3><p class="small">Two layers: a private forum where regulators and institutions speak off the record, and an open summit. Every two years, in a museum, with a theme per edition.</p></div>
+  </div>
+</section>
+
+<section id="s03-en">
+  <div class="cab"><div><span class="k">03 · About the Bienal</span><h2 class="h">The <em>boilerplate</em></h2><p class="body mut">For the end of your story. Two lengths.</p></div><span class="ord">03</span></div>
+  <div class="grid"><div class="c6 ficha stack" style="gap:12px;align-content:start"><div class="row"><span class="k">Short · 49 words</span><button class="pill cp" type="button" data-copy="sobre-corto-en">Copy text</button></div><p class="body" id="sobre-corto-en">Bienal Punta is a gathering held every two years in Punta del Este, Uruguay, where the region's capital, the people who regulate it and the people who build its infrastructure sit at the same table. Its first edition, Bienal Blockchain Punta, takes place on March 5–6, 2027.</p></div><div class="c6 ficha stack" style="gap:12px;align-content:start"><div class="row"><span class="k">Long · 96 words</span><button class="pill cp" type="button" data-copy="sobre-largo-en">Copy text</button></div><p class="body" id="sobre-largo-en">Bienal Punta is a gathering held every two years in Punta del Este, Uruguay, where the region's capital, the people who regulate it and the people who build its infrastructure sit at the same table. Each edition has a theme: the first, Bienal Blockchain Punta, takes place on March 5–6, 2027, at the Atchugarry Museum of Contemporary Art (MACA) and Casa Manantial, and is devoted to stablecoins and payments, the tokenization of real-world assets, and agentic finance. It is produced by Both Ventures, with Casa Manantial as co-producer. More at <a href="https://bienalpunta.com">bienalpunta.com</a>.</p></div></div>
+</section>
+
+<section id="s04-en">
+  <div class="cab"><div><span class="k">04 · Downloads</span><h2 class="h">Logos and <em>photos</em></h2><p class="body mut">Logos as vector and transparent PNG; photos as high-resolution JPEG. Please credit each photo when you publish it.</p></div><span class="ord">04</span></div>
+  <span class="k sub">Logos</span>
+  <div class="logos"><div class="ficha logo-card stack"><div class="sw"><div class="sw-c"><img src="kit/logos/bienal-blockchain-punta_horizontal_negro.png" alt="Horizontal"></div><div class="sw-o"><img src="kit/logos/bienal-blockchain-punta_horizontal_blanco.png" alt=""></div></div><span class="t">Horizontal</span><div class="pills"><a class="pill" download href="kit/logos/bienal-blockchain-punta_horizontal_negro.svg">SVG · black</a><a class="pill" download href="kit/logos/bienal-blockchain-punta_horizontal_negro.png">PNG · black</a><a class="pill pill--void" download href="kit/logos/bienal-blockchain-punta_horizontal_blanco.svg">SVG · white</a><a class="pill pill--void" download href="kit/logos/bienal-blockchain-punta_horizontal_blanco.png">PNG · white</a></div></div><div class="ficha logo-card stack"><div class="sw"><div class="sw-c"><img src="kit/logos/bienal-blockchain-punta_apilado_negro.png" alt="Stacked"></div><div class="sw-o"><img src="kit/logos/bienal-blockchain-punta_apilado_blanco.png" alt=""></div></div><span class="t">Stacked</span><div class="pills"><a class="pill" download href="kit/logos/bienal-blockchain-punta_apilado_negro.svg">SVG · black</a><a class="pill" download href="kit/logos/bienal-blockchain-punta_apilado_negro.png">PNG · black</a><a class="pill pill--void" download href="kit/logos/bienal-blockchain-punta_apilado_blanco.svg">SVG · white</a><a class="pill pill--void" download href="kit/logos/bienal-blockchain-punta_apilado_blanco.png">PNG · white</a></div></div><div class="ficha logo-card stack"><div class="sw"><div class="sw-c"><img src="kit/logos/bienal-blockchain-punta_isotipo_negro.png" alt="Mark (the dunes)"></div><div class="sw-o"><img src="kit/logos/bienal-blockchain-punta_isotipo_blanco.png" alt=""></div></div><span class="t">Mark (the dunes)</span><div class="pills"><a class="pill" download href="kit/logos/bienal-blockchain-punta_isotipo_negro.svg">SVG · black</a><a class="pill" download href="kit/logos/bienal-blockchain-punta_isotipo_negro.png">PNG · black</a><a class="pill pill--void" download href="kit/logos/bienal-blockchain-punta_isotipo_blanco.svg">SVG · white</a><a class="pill pill--void" download href="kit/logos/bienal-blockchain-punta_isotipo_blanco.png">PNG · white</a></div></div></div>
+  <span class="k sub">Photos</span>
+  <div class="fotos"><figure class="ficha foto stack"><a download href="kit/fotos/bienal-punta_maca-vista-aerea.jpg"><img src="kit/thumbs/bienal-punta_maca-vista-aerea.jpg" alt="The Atchugarry Museum of Contemporary Art (MACA), venue of the Forum, from the air."></a><figcaption class="small">The Atchugarry Museum of Contemporary Art (MACA), venue of the Forum, from the air.<span class="cred"><span class="k">Credit</span>Courtesy of MACA</span></figcaption><a class="pill" download href="kit/fotos/bienal-punta_maca-vista-aerea.jpg">JPG · 2000×1116</a></figure><figure class="ficha foto stack"><a download href="kit/fotos/bienal-punta_maca-exterior.jpg"><img src="kit/thumbs/bienal-punta_maca-exterior.jpg" alt="MACA, in Manantiales, Punta del Este."></a><figcaption class="small">MACA, in Manantiales, Punta del Este.<span class="cred"><span class="k">Credit</span>U.S. Embassy in Uruguay · public domain</span></figcaption><a class="pill" download href="kit/fotos/bienal-punta_maca-exterior.jpg">JPG · 1285×1280</a></figure><figure class="ficha foto stack"><a download href="kit/fotos/bienal-punta_punta-del-este-peninsula.jpg"><img src="kit/thumbs/bienal-punta_punta-del-este-peninsula.jpg" alt="The Punta del Este peninsula."></a><figcaption class="small">The Punta del Este peninsula.<span class="cred"><span class="k">Credit</span>Jimmy Baikovicius · CC BY-SA 2.0</span></figcaption><a class="pill" download href="kit/fotos/bienal-punta_punta-del-este-peninsula.jpg">JPG · 3600×1373</a></figure><div class="ficha foto falta-foto stack"><div class="ph"><span class="k">Casa Manantial</span></div><p class="small mut"><mark class="falta">Casa Manantial: photos coming in the next few days.</mark></p></div></div>
+</section>
+
+<section id="s05-en">
+  <div class="cab"><div><span class="k">05 · Coverage</span><h2 class="h">Accreditation <em>and rules</em></h2><p class="body mut">What may be quoted, how to get accredited, who to ask for an interview.</p></div><span class="ord">05</span></div>
+  <div class="grid">
+    <div class="c7 ficha shell"><table class="rwd kv"><tbody><tr><th scope="row">Accreditation</th><td>Open until Friday, February 26, 2027. Email <a href="mailto:prensa@bienalpunta.com">prensa@bienalpunta.com</a> with your name, outlet, role, links to two pieces published in the last six months and what you plan to cover. Reply within five business days. One accreditation per person.</td></tr><tr><th scope="row">The Summit</th><td>On the record. May be quoted, recorded and photographed. Press room at MACA on Saturday 6.</td></tr><tr><th scope="row">The Forum and dinners</th><td>Off the record. Topics and participating institutions may be reported; who said what may not.</td></tr><tr><th scope="row">Briefing</th><td>Online briefing for accredited press on Tuesday, March 2, 2027.</td></tr><tr><th scope="row">Interviews</th><td>Arranged through <a href="mailto:prensa@bienalpunta.com">prensa@bienalpunta.com</a>. Speaker availability is confirmed as speakers are announced.</td></tr></tbody></table></div>
+    <div class="c5 ficha stack col-top" style="gap:8px"><span class="k" style="margin-bottom:4px">FAQ</span><details class="tile"><summary class="t">Is this a crypto event?</summary><p class="small">It is about the financial infrastructure being built on blockchain: stablecoin payments, tokenization of real-world assets and software agents that move money. It speaks to the financial system and its regulators, not only to the crypto industry.</p></details><details class="tile"><summary class="t">Who is speaking?</summary><p class="small">The first speakers will be announced in the coming weeks. This kit is updated with each announcement.</p></details><details class="tile"><summary class="t">Why «Bienal»?</summary><p class="small">Because it returns every two years to Punta del Este. Blockchain is the theme of the 2027 edition; later editions may have another.</p></details><details class="tile"><summary class="t">Can I attend?</summary><p class="small">The Summit is open, capped at 600 people: join the waitlist at <a href="https://bienalpunta.com">bienalpunta.com</a>. The Forum is by invitation.</p></details><details class="tile"><summary class="t">Are there photos of the venues?</summary><p class="small">Yes, under Downloads, with credits. Photos of Casa Manantial will be added in the coming days.</p></details></div>
+  </div>
+</section>
+
+<section id="s06-en">
+  <div class="cab"><div><span class="k">06 · Contact</span><h2 class="h">Press <em>contact</em></h2><p class="body mut">We reply the same day.</p></div><span class="ord">06</span></div>
+  <div class="grid">
+    <div class="c7 ficha shell tinta tinta--sage stack" style="gap:16px">
+      <span class="k">Email</span>
+      <a class="mail" href="mailto:prensa@bienalpunta.com">prensa@bienalpunta.com</a>
+      <div><a class="btn" href="mailto:prensa@bienalpunta.com?subject=Bienal%20Blockchain%20Punta%202027">Email the press office →</a></div>
+    </div>
+    <div class="c5 ficha shell"><table class="rwd kv"><tbody><tr><th scope="row">Email</th><td><a href="mailto:prensa@bienalpunta.com">prensa@bienalpunta.com</a></td></tr><tr><th scope="row">Phone and WhatsApp</th><td><mark class="falta">press number: Lola to set</mark></td></tr><tr><th scope="row">Contact</th><td><mark class="falta">Name of the press contact, Arco</mark></td></tr><tr><th scope="row">Website</th><td><a href="https://bienalpunta.com">bienalpunta.com</a></td></tr></tbody></table></div>
+  </div>
+</section>
+</div>
+</main>
+<footer class="wrap">
+  <div class="ficha shell">
+    <div>
+      <a class="lock" href="#top" style="margin-bottom:10px"><span class="p" style="font-size:26px">BIENAL</span><span class="s" style="font-size:28px">Blockchain</span><span class="p" style="font-size:26px">PUNTA 2027</span></a>
+      <p class="small mut" style="max-width:78ch"><span data-only="es">Fotos de terceros: ver créditos en cada imagen y en el ZIP.</span><span data-only="en">Third-party photos: see the credit on each image and in the ZIP.</span> <a href="https://bienalpunta.com">bienalpunta.com</a> · Instagram y X <a href="https://instagram.com/bienalpunta">@bienalpunta</a></p>
+    </div>
+    <ol class="eds" style="margin:0;padding:0"><li><span>Nº 001</span><b>2027</b><span>Blockchain</span></li><li><span>Nº 002</span><b>2029</b><span>—</span></li><li><span>Nº 003</span><b>2031</b><span>—</span></li></ol>
+  </div>
+</footer>
+<script>
+(() => {
+"use strict";
+const root = document.documentElement, $ = s => document.querySelector(s);
+const T = {es: {ok: "Copiado", cp: "Copiar texto"}, en: {ok: "Copied", cp: "Copy text"}};
+/* idioma: ?lang=en o #en, si no lo último elegido, si no español */
+const setLang = l => { root.lang = l; try { localStorage.setItem("bp-prensa-lang", l); } catch (e) {} };
+const q = new URLSearchParams(location.search).get("lang") || (location.hash === "#en" ? "en" : location.hash === "#es" ? "es" : null);
+let saved = null; try { saved = localStorage.getItem("bp-prensa-lang"); } catch (e) {}
+setLang(q === "en" || q === "es" ? q : saved === "en" ? "en" : "es");
+$("#lng").addEventListener("click", () => setLang(root.lang === "es" ? "en" : "es"));
+document.querySelectorAll(".sw-lang").forEach(b => b.addEventListener("click", () => { setLang(b.dataset.to); const g = document.getElementById("s01-" + b.dataset.to); g && g.scrollIntoView(); }));
+/* noche por botón */
+const tog = $("#tog");
+const night = v => { root.classList.toggle("noche", v); tog.setAttribute("aria-pressed", String(v)); try { localStorage.setItem("bp-noche", v ? "1" : "0"); } catch (e) {} };
+tog.addEventListener("click", () => night(!root.classList.contains("noche")));
+try { if (localStorage.getItem("bp-noche") === "1") night(true); } catch (e) {}
+/* copiar: texto plano del bloque */
+document.querySelectorAll(".cp").forEach(b => b.addEventListener("click", async () => {
+  const el = document.getElementById(b.dataset.copy); if (!el) return;
+  const txt = el.innerText.replace(/\n{3,}/g, "\n\n").trim();
+  const done = () => { b.textContent = T[root.lang].ok; setTimeout(() => (b.textContent = T[root.lang].cp), 1600); };
+  try { await navigator.clipboard.writeText(txt); done(); }
+  catch (e) { const r = document.createRange(); r.selectNodeContents(el); const s = getSelection(); s.removeAllRanges(); s.addRange(r); try { document.execCommand("copy"); done(); } catch (e2) {} }
+}));
+})();
+</script>
+<script>/* zero-fix.js · regla dura del cero pixel — no sacar: marca/_engine/zero_fix.py */
+/* El cero de Handjet se lee como un ocho (René, 2026-10-06): en todo texto
+   compuesto en --pixel el «0» se DIBUJA como «O» mayúscula de la misma fuente.
+   El «0» queda en el DOM (transparente, encima) y la «O» es un ::before — se ve
+   la O, se copia el 0. Corre al final, después de que la página se armó. */
+(function () {
+  const st = document.createElement("style");
+  st.textContent = ".z0{position:relative}.z0::before{content:'O'}" +
+    ".z0>b{position:absolute;left:0;top:0;font:inherit;-webkit-text-fill-color:transparent;color:transparent}";
+  document.head.appendChild(st);
+  const isPix = (el) => /^\s*"?Handjet/.test(getComputedStyle(el).fontFamily);
+  const fix = (root) => {
+    if (!root || root.nodeType !== 1) return;
+    const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), hits = [];
+    for (let n; (n = w.nextNode());) {
+      const el = n.parentElement;
+      if (n.nodeValue.includes("0") && el && !el.closest(".z0") && isPix(el)) hits.push(n);
+    }
+    hits.forEach((n) => {
+      const frag = document.createDocumentFragment();
+      n.nodeValue.split(/(0)/).forEach((s) => {
+        if (s === "0") {
+          const z = document.createElement("span"); z.className = "z0";
+          const b = document.createElement("b"); b.textContent = "0"; z.appendChild(b);
+          frag.appendChild(z);
+        } else if (s) frag.appendChild(document.createTextNode(s));
+      });
+      n.parentNode.replaceChild(frag, n);
+    });
+  };
+  const run = () => fix(document.body);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(run); else run();
+  run();
+  new MutationObserver((ms) => ms.forEach((m) => fix(m.target.nodeType === 1 ? m.target : m.target.parentElement)))
+    .observe(document.body, { childList: true, characterData: true, subtree: true });
+})();
+</script>
+</body>
+</html>

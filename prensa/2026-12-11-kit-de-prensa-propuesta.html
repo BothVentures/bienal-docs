@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Kit de prensa: qué es, cómo se comparte y qué falta (propuesta)</title>
+<meta name="claude:search" content="Bienal Blockchain Punta: propuesta del kit de prensa, cómo compartirlo por mail y WhatsApp, textos listos, secuencia del lanzamiento del 17-dic y lo que falta.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;900&family=Handjet:wght@400..900&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap">
+<style>
+/* ======================================================================
+   Bienal Punta — superficie de herramienta (reportes · tableros) · V0.1.0
+   Sobre los tokens «Hyper-Neo-Class» (marca/_engine/tokens.hnc.css).
+   La mesa gris, la ficha blanca de radio grande, la cifra en Handjet,
+   la ficha teñida con el papel con tintas y grano, todo gráfico en trama
+   de puntos, mono para lo que informa. Referencia: _refs/ui-superpower.
+   ====================================================================== */
+:root{
+  color-scheme: light;
+  /* tintas HNC */
+  --paper:#FFFFFF; --void:#12140F; --campo:#6B6C5C; --quiet:#1D2016; --paper-d:#D8D8D2; --crema:#F2EDE4;
+  --c-peri:#969DDA; --c-tan:#C6AB7E; --c-red:#E8503F; --c-sage:#9FB185;
+  /* la superficie de herramienta */
+  --mesa:#E7E7E2;            /* 06 · la mesa: el gris sobre el que se apoyan las fichas */
+  --ficha:var(--paper);      /* la ficha */
+  --ficha-2:#F3F3EF;         /* la ficha dentro de la ficha */
+  --tinta:var(--void);
+  --tinta-2:var(--campo);
+  --tinta-3:rgba(18,20,15,.5);
+  --edge:rgba(18,20,15,.07);
+  --trama:rgba(18,20,15,.16); /* el punto vacío de la trama */
+  --sombra:0 1px 2px rgba(18,20,15,.04), 0 14px 36px rgba(18,20,15,.07);
+  --sombra-shell:0 2px 4px rgba(18,20,15,.05), 0 24px 60px rgba(18,20,15,.12);
+  --r-shell:28px; --r-card:18px; --r-tile:12px; --r-pill:999px;
+  --disp:"Archivo","Helvetica Neue",Arial,sans-serif;
+  --pixel:"Handjet","Archivo",monospace;
+  --tema:"Instrument Serif",Georgia,serif;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --s-1:4px; --s-2:8px; --s-3:12px; --s-4:16px; --s-5:24px; --s-6:32px; --s-7:48px;
+  --cell:10px;               /* la celda de la trama de datos */
+  --ease:cubic-bezier(.22,.61,.36,1);
+  --grano:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .22 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+html.noche{
+  color-scheme: dark;
+  --mesa:#0C0E09; --ficha:#1D2016; --ficha-2:#12140F;
+  --tinta:#F2EDE4; --tinta-2:#B9BAAE; --tinta-3:rgba(242,237,228,.5);
+  --edge:rgba(242,237,228,.09); --trama:rgba(242,237,228,.18);
+  --sombra:0 1px 2px rgba(0,0,0,.3), 0 14px 36px rgba(0,0,0,.35);
+  --sombra-shell:0 24px 60px rgba(0,0,0,.5);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--mesa);color:var(--tinta);font-family:var(--disp);font-weight:400;font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:inherit}
+code{font-family:var(--mono);font-size:.86em;background:var(--ficha-2);padding:.1em .4em;border-radius:6px}
+h1,h2,h3,h4,p,ul,ol{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(14px,3vw,36px)}
+
+/* ---------- voces ---------- */
+.k{display:block;font-family:var(--mono);font-weight:600;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--tinta-2)}
+.num{font-family:var(--pixel);font-weight:800;line-height:.86;letter-spacing:.02em;font-variant-numeric:tabular-nums}
+.num.xl{font-size:clamp(64px,9vw,128px)}
+.num.lg{font-size:clamp(44px,5.4vw,72px)}
+.num.md{font-size:clamp(30px,3.4vw,44px)}
+.num.sm{font-size:24px}
+.body{font-size:15px;line-height:1.5;max-width:62ch}
+.lead{font-size:clamp(17px,1.7vw,21px);line-height:1.35;font-weight:600;letter-spacing:-.008em;max-width:46ch}
+.mut{color:var(--tinta-2)}
+.small{font-size:13px;line-height:1.45}
+.ser{font-family:var(--tema);font-style:italic;font-weight:400;letter-spacing:-.01em}
+h2,h3{letter-spacing:-.02em}
+.h{font-weight:900;text-transform:uppercase;line-height:.96;letter-spacing:-.025em;font-size:clamp(28px,4vw,52px);text-wrap:balance}
+.h em{font-family:var(--tema);font-style:italic;font-weight:400;text-transform:none;letter-spacing:-.012em;font-size:1.28em;line-height:.86}
+.t{font-weight:900;font-size:clamp(17px,1.6vw,21px);line-height:1.1;letter-spacing:-.02em}
+
+/* ---------- la barra ---------- */
+.bar{position:sticky;top:12px;z-index:30;margin:12px auto 0;max-width:1240px;padding:0 clamp(10px,3vw,36px)}
+.bar .shell{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:var(--s-3);background:color-mix(in srgb,var(--ficha) 86%,transparent);backdrop-filter:saturate(1.3) blur(18px);-webkit-backdrop-filter:saturate(1.3) blur(18px);border-radius:var(--r-pill);padding:8px 10px 8px 16px;box-shadow:var(--sombra)}
+.lock{display:inline-flex;align-items:baseline;gap:.3em;text-decoration:none;white-space:nowrap}
+.lock .p{font-family:var(--pixel);font-weight:800;font-size:22px;letter-spacing:.04em;line-height:1}
+.lock .s{font-family:var(--tema);font-style:italic;font-size:24px;line-height:1}
+.lock .pie{font-family:var(--mono);font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--tinta-2);margin-left:.8em}
+.nav{display:flex;gap:4px;overflow:auto;scrollbar-width:none;justify-self:center}
+.nav::-webkit-scrollbar{display:none}
+.nav a{font-family:var(--mono);font-weight:600;font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;padding:9px 12px;border-radius:var(--r-pill);color:var(--tinta-2);white-space:nowrap;transition:background .2s var(--ease),color .2s var(--ease)}
+.nav a:hover,.nav a[aria-current]{background:var(--ficha-2);color:var(--tinta)}
+.right{display:flex;align-items:center;gap:8px}
+.ord{font-family:var(--pixel);font-weight:800;font-size:18px;letter-spacing:.04em;color:var(--tinta-2);white-space:nowrap}
+.tog{appearance:none;border:0;background:var(--tinta);color:var(--mesa);width:36px;height:36px;border-radius:50%;cursor:pointer;display:grid;place-items:center;font-family:var(--mono);font-size:.6rem;font-weight:600;letter-spacing:.06em}
+@media(max-width:860px){.bar .shell{grid-template-columns:auto auto}.nav{display:none}.lock .pie{display:none}}
+
+/* ---------- fichas ---------- */
+.ficha{background:var(--ficha);border-radius:var(--r-card);padding:clamp(16px,2.2vw,26px);box-shadow:var(--sombra);position:relative;overflow:hidden;min-width:0}
+.ficha.shell{border-radius:var(--r-shell);padding:clamp(18px,2.6vw,32px)}
+.tile{background:var(--ficha-2);border-radius:var(--r-tile);padding:14px 16px;min-width:0}
+.tinta{color:var(--void);isolation:isolate}
+.tinta::before{content:"";position:absolute;inset:0;z-index:-1;background-color:#F6F6F2;background-blend-mode:multiply,normal,normal,normal,normal}
+.tinta--sage::before{background-image:var(--grano),radial-gradient(70% 70% at 0% 100%, color-mix(in srgb,var(--c-sage) 92%,transparent), color-mix(in srgb,var(--c-sage) 40%,transparent) 45%, transparent 80%),radial-gradient(60% 60% at 100% 0%, color-mix(in srgb,var(--c-tan) 70%,transparent), transparent 70%)}
+.tinta--peri::before{background-image:var(--grano),radial-gradient(70% 70% at 0% 0%, color-mix(in srgb,var(--c-peri) 92%,transparent), color-mix(in srgb,var(--c-peri) 40%,transparent) 45%, transparent 80%),radial-gradient(60% 60% at 100% 100%, color-mix(in srgb,var(--c-sage) 60%,transparent), transparent 70%)}
+.tinta--tan::before{background-image:var(--grano),radial-gradient(70% 70% at 100% 100%, color-mix(in srgb,var(--c-tan) 92%,transparent), color-mix(in srgb,var(--c-tan) 40%,transparent) 45%, transparent 80%),radial-gradient(55% 55% at 0% 0%, color-mix(in srgb,var(--c-peri) 50%,transparent), transparent 70%)}
+.tinta--red::before{background-image:var(--grano),radial-gradient(70% 70% at 100% 0%, color-mix(in srgb,var(--c-red) 70%,transparent), color-mix(in srgb,var(--c-red) 26%,transparent) 45%, transparent 80%),radial-gradient(55% 55% at 0% 100%, color-mix(in srgb,var(--c-tan) 60%,transparent), transparent 70%)}
+.tinta--papel::before{background-image:var(--grano),
+  radial-gradient(52% 56% at 0% 0%, color-mix(in srgb,var(--c-peri) 62%,transparent), transparent 72%),
+  radial-gradient(50% 52% at 100% 0%, color-mix(in srgb,var(--c-tan) 60%,transparent), transparent 74%),
+  radial-gradient(50% 50% at 0% 100%, color-mix(in srgb,var(--c-sage) 60%,transparent), transparent 74%),
+  radial-gradient(40% 42% at 100% 100%, color-mix(in srgb,var(--c-red) 36%,transparent), transparent 72%)}
+.tinta .k{color:rgba(18,20,15,.62)}
+.tinta .mut{color:rgba(18,20,15,.66)}
+.tinta code{background:rgba(255,255,255,.55)}
+.trama-pie{position:relative;padding-bottom:88px}
+.trama-pie::after{content:"";position:absolute;top:auto;left:6%;right:6%;bottom:0;height:56px;z-index:0;background-image:radial-gradient(circle,var(--trama) 1.5px,transparent 1.7px);background-size:11px 11px;-webkit-mask-image:linear-gradient(to top,#000 10%,transparent);mask-image:linear-gradient(to top,#000 10%,transparent);pointer-events:none}
+.tinta.trama-pie::after{background-image:radial-gradient(circle,rgba(18,20,15,.5) 1.5px,transparent 1.7px)}
+
+/* ---------- pastillas e insignias ---------- */
+.pill{display:inline-flex;align-items:center;gap:.5em;font-family:var(--mono);font-weight:600;font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;padding:6px 11px;border-radius:var(--r-pill);background:var(--ficha-2);color:var(--tinta);line-height:1;white-space:nowrap}
+.pill i{width:7px;height:7px;border-radius:50%;background:currentColor;opacity:.75}
+.pill--sage{background:color-mix(in srgb,var(--c-sage) 42%,var(--ficha));color:var(--void)}
+.pill--peri{background:color-mix(in srgb,var(--c-peri) 42%,var(--ficha));color:var(--void)}
+.pill--tan{background:color-mix(in srgb,var(--c-tan) 46%,var(--ficha));color:var(--void)}
+.pill--red{background:color-mix(in srgb,var(--c-red) 36%,var(--ficha));color:var(--void)}
+.pill--void{background:var(--tinta);color:var(--mesa)}
+.pills{display:flex;flex-wrap:wrap;gap:6px}
+.sello{display:inline-block;font-family:var(--mono);font-weight:700;font-size:.54rem;letter-spacing:.08em;text-transform:uppercase;background:var(--void);color:var(--crema);padding:4px 7px;border-radius:4px}
+.ins{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--tinta);color:var(--mesa);font-family:var(--pixel);font-weight:800;font-size:18px;line-height:1}
+.tinta .ins{background:var(--void);color:var(--crema)}
+
+/* ---------- retícula ---------- */
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--s-3)}
+.c3{grid-column:span 3}.c4{grid-column:span 4}.c5{grid-column:span 5}.c6{grid-column:span 6}.c7{grid-column:span 7}.c8{grid-column:span 8}.c12{grid-column:span 12}
+@media(max-width:980px){.c3,.c4{grid-column:span 6}.c5,.c7,.c8{grid-column:span 12}}
+@media(max-width:620px){.c3,.c4,.c6{grid-column:span 12}}
+.tiles{display:grid;gap:8px}
+.tiles.n2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tiles.n3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.tiles.n4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.tiles.n5{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media(max-width:860px){.tiles.n4,.tiles.n5{grid-template-columns:repeat(2,minmax(0,1fr))}.tiles.n3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.tiles.n2,.tiles.n3,.tiles.n4,.tiles.n5{grid-template-columns:1fr}}
+.stack{display:grid;gap:var(--s-3)}
+
+/* ---------- secciones ---------- */
+section{padding:clamp(28px,4.5vw,56px) 0 0}
+section:last-of-type{padding-bottom:clamp(28px,4.5vw,56px)}
+.cab{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:var(--s-4);margin-bottom:var(--s-4);padding:0 6px}
+.cab .ord{font-size:clamp(26px,3vw,40px);color:var(--tinta)}
+.cab .k{margin-bottom:6px}
+.cab p{margin-top:10px}
+
+/* ---------- hero ---------- */
+.hero{padding-top:clamp(28px,5vw,64px)}
+.hero .h{font-size:clamp(34px,5.4vw,72px);max-width:14ch}
+.kpi{display:grid;gap:6px;align-content:space-between}
+.kpi .u{font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+.delta{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:.62rem;letter-spacing:.08em;text-transform:uppercase}
+
+/* ---------- trama de datos (svg) ---------- */
+.dots{display:block;width:100%}
+.dotrow{display:grid;grid-template-columns:9em minmax(0,1fr) 3em;align-items:center;gap:12px;padding:7px 0}
+.dotrow+.dotrow{border-top:1px solid var(--edge)}
+.dotrow .lab{font-weight:600;font-size:13px;line-height:1.2}
+.dotrow .n{font-family:var(--pixel);font-weight:800;font-size:22px;text-align:right;line-height:1}
+@media(max-width:600px){.dotrow{grid-template-columns:7em minmax(0,1fr) 2.6em}.dotrow .lab{font-size:12px}}
+.legend{display:flex;flex-wrap:wrap;gap:14px;margin-top:10px;font-family:var(--mono);font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;color:var(--tinta-2)}
+.legend i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:middle}
+
+/* ---------- funnel ---------- */
+.funnel{display:grid;gap:6px}
+.funnel .st{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:14px;padding:10px 16px;border-radius:var(--r-tile);background:var(--ficha-2);margin-inline:auto;width:var(--w)}
+.funnel .st .num{font-size:clamp(26px,2.8vw,36px)}
+.funnel .st .l{font-size:13px;line-height:1.25;font-weight:600}
+.funnel .st.ink{background:var(--tinta);color:var(--mesa)}
+@media(max-width:620px){.funnel .st{width:100%}}
+
+/* ---------- tablas ---------- */
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;font-family:var(--mono);font-weight:600;font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--tinta-2);padding:0 10px 10px;border-bottom:1px solid var(--edge)}
+td{padding:12px 10px;border-bottom:1px solid var(--edge);vertical-align:top;line-height:1.4}
+tr:last-child td{border-bottom:0}
+td.r,th.r{text-align:right}
+td .num{font-size:22px}
+@media(max-width:640px){.rwd thead{display:none}.rwd tr{display:grid;gap:4px;padding:12px 0;border-bottom:1px solid var(--edge)}.rwd td{display:block;border:0;padding:0}.rwd td[data-l]::before{content:attr(data-l);display:block;font-family:var(--mono);font-size:.58rem;letter-spacing:.12em;text-transform:uppercase;color:var(--tinta-2);margin-bottom:2px}.rwd td.r{text-align:left}}
+
+/* ---------- listas ---------- */
+.lst{list-style:none;display:grid;gap:8px}
+.lst li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:start;font-size:14px;line-height:1.4}
+.lst .ck{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:900;flex:none;margin-top:1px}
+.lst .ck.ok{background:color-mix(in srgb,var(--c-sage) 60%,var(--ficha));color:var(--void)}
+.lst .ck.todo{background:var(--ficha-2);border:1.5px solid var(--edge)}
+.who{font-family:var(--mono);font-weight:600;font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--tinta-2);margin-right:.5em}
+
+/* ---------- secuencia ---------- */
+.seq{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.seq .step{position:relative}
+.seq .step .d{font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--tinta-2);margin-bottom:8px}
+.seq .step .num{font-size:30px;margin-bottom:8px}
+@media(max-width:860px){.seq{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.seq{grid-template-columns:1fr}}
+
+/* ---------- pie ---------- */
+footer{padding:clamp(28px,4vw,48px) 0 40px}
+footer .shell{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:var(--s-5);align-items:center}
+.eds{display:inline-flex;gap:2px}
+.eds li{list-style:none;display:grid;gap:2px;padding:8px 12px;background:var(--ficha-2);font-family:var(--mono);font-size:.5rem;letter-spacing:.1em;text-transform:uppercase;color:var(--tinta-2)}
+.eds li:first-child{border-radius:var(--r-tile) 0 0 var(--r-tile);background:var(--tinta);color:var(--mesa)}
+.eds li:last-child{border-radius:0 var(--r-tile) var(--r-tile) 0}
+.eds li b{font-family:var(--pixel);font-weight:800;font-size:20px;letter-spacing:.04em;line-height:1;color:inherit}
+@media(max-width:700px){footer .shell{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:no-preference){.dots circle{transition:fill .4s var(--ease)}}
+/* ---------- propios de esta pieza ---------- */
+.rr{display:grid;grid-template-columns:6.6em minmax(0,1fr) 4.4em;align-items:center;gap:12px;padding:8px 0}
+.rr+.rr{border-top:1px solid var(--edge)}
+.rr .lab{font-family:var(--mono);font-weight:600;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase}
+.rr .n{font-family:var(--pixel);font-weight:800;font-size:22px;text-align:right;line-height:1}
+.rr .n small{display:block;font-family:var(--mono);font-size:.5rem;letter-spacing:.1em;font-weight:600;color:var(--tinta-2);margin-top:3px}
+.rr .nt{grid-column:2/4;font-size:12px;line-height:1.35;color:var(--tinta-2);margin-top:-4px}
+.gate,.pause{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:8px 0;padding:12px 14px;border-radius:var(--r-tile);background:var(--ficha-2);font-size:13px;line-height:1.4}
+.pause{background:transparent;border:1.5px dashed var(--edge);justify-content:center;font-family:var(--mono);font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;color:var(--tinta-2)}
+@media(max-width:600px){.rr{grid-template-columns:5.4em minmax(0,1fr) 3.4em}}
+.opt .num{font-size:clamp(40px,4.4vw,58px)}
+.opt .cost{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;align-items:end}
+.opt .cost .u{font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--tinta-2);font-weight:600;padding-bottom:6px}
+.lst{padding:0;margin:0}
+.col-top{align-self:start;align-content:start}
+.col-top>.ficha{align-content:start}
+.lst .ck.no{background:var(--ficha-2);color:var(--tinta-2)}
+.tinta .lst .ck.no{background:rgba(255,255,255,.55)}
+/* ---------- sumados por «Plan 360» (2026-12-09): secuencia de 4 columnas, bloque de código y arreglos de móvil (stack, pastillas, nav, barra, anclas) ---------- */
+.seq.n4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:860px){.seq.n4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.seq.n4{grid-template-columns:1fr}}
+pre{font-family:var(--mono);font-size:12px;line-height:1.5;background:var(--ficha-2);padding:14px 16px;border-radius:var(--r-tile);overflow:auto;margin:0;white-space:pre}
+.tinta pre{background:rgba(255,255,255,.55)}
+.stack{grid-template-columns:minmax(0,1fr)}
+code{overflow-wrap:anywhere}
+@media(max-width:480px){.pill{white-space:normal;line-height:1.25}}
+@media(max-width:380px){footer .lock{flex-wrap:wrap;white-space:normal}}
+.nav{max-width:100%}
+.bar .right{justify-self:end}
+.seq .step .num{display:block}
+section[id]{scroll-margin-top:96px}
+
+.prosa{font-size:15px;line-height:1.55}
+.prosa p{margin:0 0 12px;max-width:76ch} .prosa ul,.prosa ol{margin:0 0 12px;padding-left:20px;max-width:76ch} .prosa li{margin-bottom:6px}
+.prosa h3{font-weight:900;font-size:18px;letter-spacing:-.01em;margin:22px 0 8px}
+.prosa table{margin:6px 0 16px}
+.prosa a{text-decoration-thickness:1px;text-underline-offset:2px}
+.tw{overflow:auto}
+.cpw{position:relative;margin:0 0 14px} .cpw pre{white-space:pre-wrap;font-size:12.5px;padding-top:40px} .cpw .cp{position:absolute;top:10px;right:10px;cursor:pointer;border:0}
+.cpw .cp:hover{background:var(--tinta);color:var(--mesa)}
+.btn{display:inline-flex;align-items:center;gap:.5em;background:var(--void);color:var(--crema);font-family:var(--mono);font-weight:600;font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;padding:13px 18px;border-radius:var(--r-pill);text-decoration:none}
+</style>
+</head>
+<body>
+<div class="bar"><div class="shell">
+  <a class="lock" href="#inicio" aria-label="Bienal Punta"><span class="p">BIENAL</span><span class="s">Punta</span><span class="pie">Kit de prensa</span></a>
+  <nav class="nav" aria-label="Secciones"><a href="#s01">El kit</a><a href="#s02">Research</a><a href="#s03">Dónde vive</a><a href="#s04">Cómo se comparte</a><a href="#s05">Secuencia</a><a href="#s06">Textos</a><a href="#s07">Qué falta</a><a href="#s08">Decidir</a></nav>
+  <div class="right"><span class="ord">Nº 001</span><button class="tog" id="tog" type="button" aria-pressed="false" title="Modo noche">◐</button></div>
+</div></div>
+<main class="wrap">
+<section class="hero" id="inicio">
+  <div class="grid">
+    <div class="c7 stack">
+      <div class="ficha shell stack prosa" style="gap:14px">
+        <span class="k">Bienal Punta 2027 · Prensa · 11-dic-2026</span>
+        <h1 class="h">Kit de <em>prensa</em></h1>
+        <p><strong>Qué es.</strong> La propuesta para el kit de prensa del lanzamiento: qué lleva, dónde vive y cómo le llega a cada periodista. La primera versión del kit ya está armada (la sala de prensa y el ZIP); acá está cómo se manda.</p>
+<p><strong>En una línea.</strong> El kit es una página, no un adjunto: <code>bienalpunta.com/prensa</code>, bilingüe, con un ZIP para bajar. El mail lleva la gacetilla en el cuerpo y el link. WhatsApp solo para quien ya conoce a René, y como aviso, nunca en lugar del mail.</p>
+        <div class="pills"><span class="pill pill--sage"><i></i>Kit armado</span><span class="pill pill--peri"><i></i>Gacetilla en el Doc</span><span class="pill pill--tan"><i></i>Falta: firma, prensa@, fotos CM</span></div>
+      </div>
+      <div class="tiles n3">
+        <div class="ficha kpi"><span class="k">Lanzamiento</span><span class="num lg">17·12</span><span class="small mut">7:00, El Observador primero</span></div>
+        <div class="ficha kpi"><span class="k">Canales</span><span class="num lg">2</span><span class="small mut">mail siempre; WhatsApp si hay relación</span></div>
+        <div class="ficha kpi"><span class="k">Pendientes</span><span class="num lg">7</span><span class="small mut">ver § 7, con dueño y fecha</span></div>
+      </div>
+    </div>
+    <div class="c5 stack">
+      <div class="ficha shell tinta tinta--sage trama-pie stack" style="gap:14px;min-height:300px;align-content:start">
+        <span class="k">La primera versión</span>
+        <span class="num lg">SALA</span>
+        <p class="small">La sala de prensa como la vería un periodista: gacetilla, datos, logos, fotos, acreditación y contacto, en español y en inglés, con el ZIP para bajar. Lo amarillo es lo que falta.</p>
+        <div><a class="btn" href="https://bothventures.github.io/bienal-docs/prensa/sala/" target="_blank" rel="noopener">Abrir la sala de prensa →</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="s01">
+  <div class="cab"><div><span class="k">01 · Qué hay en el kit</span><h2 class="h">Qué hay en el <em>kit</em></h2></div><span class="ord">01</span></div>
+  <div class="ficha shell prosa"><div class="tw"><table class="rwd">
+<thead>
+<tr>
+<th>Pieza</th>
+<th>Qué tiene</th>
+<th>Estado</th>
+</tr>
+</thead>
+<tbody>
+<tr><td data-l="
+
+Pieza"><strong>Sala de prensa</strong> (una página, ES/EN)</td><td data-l="Qué tiene">Gacetilla para copiar, datos, por qué es noticia, texto institucional en dos largos, logos y fotos, acreditación y reglas, preguntas frecuentes, contacto</td><td data-l="Estado">Armada. Lo que falta está marcado en amarillo</td></tr>
+<tr><td data-l="
+
+Pieza"><strong>Gacetilla</strong></td><td data-l="Qué tiene">PDF (con datos y texto institucional en la segunda página) y TXT, en español y en inglés</td><td data-l="Estado">Lleva el borrador sin nombres. Se reemplaza por la que firme René</td></tr>
+<tr><td data-l="
+
+Pieza"><strong>Logos</strong></td><td data-l="Qué tiene">Horizontal, apilado e isotipo. SVG y PNG transparente, negro y blanco</td><td data-l="Estado">Listo</td></tr>
+<tr><td data-l="
+
+Pieza"><strong>Fotos</strong></td><td data-l="Qué tiene">MACA aérea (cortesía del museo), MACA exterior (dominio público), la península (CC BY-SA), con epígrafe y crédito</td><td data-l="Estado">Listo. <strong>Faltan las de Casa Manantial</strong></td></tr>
+<tr><td data-l="
+
+Pieza"><strong>ZIP</strong></td><td data-l="Qué tiene">Todo lo anterior más un LEEME, en un archivo de 3 MB</td><td data-l="Estado">Listo</td></tr>
+</tbody>
+</table></div>
+<p><strong>Lo que no lleva, a propósito.</strong> Ningún nombre de speaker, sponsor, partner o institución sin OK escrito (regla A8). Tampoco hay sección de cobertura anterior, porque es la primera edición. En su lugar van los tres ángulos (por qué ahora, por qué Uruguay, por qué así), que es lo que el research dice que reemplaza a la cobertura previa.</p>
+<p><strong>Cómo se actualiza.</strong> El texto vive en <code>marketing/prensa/kit-de-prensa.md</code>. Se edita ahí y se corre <code>python3 marketing/prensa/kit-de-prensa.build.py</code>. Cada speaker con OK suma su bio y su foto en una sección nueva. Las fotos de los speakers ya están en <code>marca/_assets/speakers/</code> y no se usan hasta el OK.</p></div>
+</section>
+<section id="s02">
+  <div class="cab"><div><span class="k">02 · Lo que dice el research</span><h2 class="h">Lo que dice el <em>research</em></h2></div><span class="ord">02</span></div>
+  <div class="ficha shell prosa"><div class="tw"><table class="rwd">
+<thead>
+<tr>
+<th>Hallazgo</th>
+<th>Qué cambia para nosotros</th>
+</tr>
+</thead>
+<tbody>
+<tr><td data-l="
+
+Hallazgo">La gacetilla es lo que más usan los periodistas: 72 % la pone primera (Cision 2025)</td><td data-l="Qué cambia para nosotros">La gacetilla va arriba en la sala y en el cuerpo del mail</td></tr>
+<tr><td data-l="
+
+Hallazgo">Prefieren el texto en HTML o en el cuerpo, no en PDF; los adjuntos se borran o caen en spam (Cision, Prowly, Business Wire)</td><td data-l="Qué cambia para nosotros"><strong>Link, no adjunto.</strong> El PDF existe para quien lo pida, no se adjunta</td></tr>
+<tr><td data-l="
+
+Hallazgo">62 % prefiere el mail uno a uno; 69 % quiere pitches de menos de 200 palabras; 78 % los quiere antes del mediodía; 50 % acepta un solo seguimiento, a los 3–7 días (Muck Rack 2025)</td><td data-l="Qué cambia para nosotros">Mails personalizados, cortos, a la mañana. Un solo seguimiento</td></tr>
+<tr><td data-l="
+
+Hallazgo">En América Latina, WhatsApp es un canal real: 31 % lo usa con periodistas, segundo después del mail (LATAM Intersect PR 2023; Comunique-se en Brasil)</td><td data-l="Qué cambia para nosotros">WhatsApp sí, pero para quien ya tiene relación y como aviso. Para Uruguay y Argentina no hay encuestas propias</td></tr>
+<tr><td data-l="
+
+Hallazgo">Fotos JPEG ≥ 3000 px con crédito; logos en vector + PNG transparente</td><td data-l="Qué cambia para nosotros">La de la península se bajó en alta (3600 px). La aérea del MACA está en 2000 px y la del exterior en 1290: pedir originales al museo</td></tr>
+<tr><td data-l="
+
+Hallazgo">La exclusiva tiene que dar algo más que la gacetilla (una entrevista, un dato)</td><td data-l="Qué cambia para nosotros">A El Observador se le ofrece la entrevista con René</td></tr>
+<tr><td data-l="
+
+Hallazgo">Los eventos serios publican criterios de acreditación: notas recientes, una persona por acreditación, respuesta en 5 días hábiles (Token2049, Money20/20, Web Summit)</td><td data-l="Qué cambia para nosotros">Así está escrita la sección de acreditación</td></tr>
+</tbody>
+</table></div>
+<p>Fuentes: <a target="_blank" rel="noopener" href="https://www.cision.com/about/press-releases/2025-press-releases/cisions-2025-state-of-the-media-report-reveals-a-tipping-point-for-trust-technology-and-pr-journalist-partnerships-302448410/">Cision 2025</a> · <a target="_blank" rel="noopener" href="https://www.prnewsonline.com/the-state-of-journalism-in-2025-insights-to-optimize-your-media-relations/">Muck Rack 2025, resumen en PR News</a> · <a target="_blank" rel="noopener" href="https://prowly.com/magazine/what-is-a-media-kit/">Prowly</a> · <a target="_blank" rel="noopener" href="https://mms.businesswire.com/media/20151020005636/en/491833/1/Business+Wire+2015+Media+Survey+North+America-1.pdf?download=1">Business Wire 2015</a> · <a target="_blank" rel="noopener" href="https://www.anp.cl/wp-content/uploads/2023/12/Event_LIPR_State-of-Journalism-in-Latin-America_2023.pdf">LATAM Intersect PR 2023</a> · <a target="_blank" rel="noopener" href="https://acontecendoaqui.com.br/comunicacao/estudo-do-grupo-comunique-se-mostra-visao-dos-assessores-de-imprensa-sobre-os/">Comunique-se</a> · <a target="_blank" rel="noopener" href="https://www.prnewswire.com/resources/articles/embargoes-exclusives-in-pr">PR Newswire, embargo y exclusiva</a> · <a target="_blank" rel="noopener" href="https://token2049.com/media-accreditation-guidelines">Token2049</a> · <a target="_blank" rel="noopener" href="https://europe.money2020.com/attend/media-press">Money20/20 Europe</a> · <a target="_blank" rel="noopener" href="https://vancouver.websummit.com/media/media-accreditation-policy">Web Summit</a>. Las cifras de Muck Rack y Cision son globales y se leyeron por resúmenes. Ley 20.345: publicada el 27-sep-2024 (<a target="_blank" rel="noopener" href="https://impo.com.uy/bases/leyes-originales/20345-2024">IMPO</a>); la gacetilla dice «septiembre de 2024».</p></div>
+</section>
+<section id="s03">
+  <div class="cab"><div><span class="k">03 · Dónde vive: una página, no un archivo</span><h2 class="h">Dónde vive: una página, no un <em>archivo</em></h2></div><span class="ord">03</span></div>
+  <div class="ficha shell prosa"><p><strong>Propuesta: <code>bienalpunta.com/prensa</code></strong> (y <code>bienalpunta.com/prensa?lang=en</code> para la prensa de afuera). Un periodista confía más en el dominio del evento que en un Drive o en un link de GitHub, y la sala es lo primero que mira cuando busca el evento.</p>
+<ul>
+<li><strong>Hasta el lanzamiento:</strong> <code>bienalpunta.com/prensa</code> no está en línea. La vista previa para el equipo está en bienal-docs (GitHub Pages, sin indexar, sin clave): ahí se prueban las descargas y se junta el feedback. Lleva el borrador de la gacetilla, así que el link no sale del equipo hasta el 17.</li>
+<li><strong>El 17-dic, a las 7:00:</strong> se publica junto con la nota de El Observador. Antes no, porque rompería el embargo.</li>
+<li><strong>Cómo se publica:</strong> con <code>scripts/deploy-site.sh</code>, sumando la carpeta <code>marketing/prensa/sala/</code> como <code>/prensa</code>. Es un cambio chico en el script; lo hace Mariano cuando René dé el OK. Lleva <code>noindex</code> hasta ese OK, como el resto del sitio.</li>
+<li><strong>Sin UTM en el link de prensa.</strong> El periodista copia el link en su nota; un <code>?utm_…</code> terminaría publicado. Se mide por referencia en GA4.</li>
+</ul></div>
+</section>
+<section id="s04">
+  <div class="cab"><div><span class="k">04 · Cómo se comparte: mail siempre, WhatsApp solo si hay relación</span><h2 class="h">Cómo se comparte: mail siempre, WhatsApp solo si hay <em>relación</em></h2></div><span class="ord">04</span></div>
+  <div class="ficha shell prosa"><div class="tw"><table class="rwd">
+<thead>
+<tr>
+<th>Destinatario</th>
+<th>Canal</th>
+<th>Quién</th>
+<th>Qué lleva</th>
+</tr>
+</thead>
+<tbody>
+<tr><td data-l="
+
+Destinatario"><strong>El Observador</strong> (exclusiva de horas)</td><td data-l="Canal">Mail con embargo, después de que Marco Simeone y René lo acuerden</td><td data-l="Quién">Lola, desde <code>prensa@</code> con copia a René</td><td data-l="Qué lleva">Gacetilla en el cuerpo, PDF adjunto (es el único caso, porque lo esperan), link privado a la sala y la oferta de entrevista con René</td></tr>
+<tr><td data-l="
+
+Destinatario"><strong>Medios de René</strong> (Infobae, La Nación, Cointelegraph)</td><td data-l="Canal">WhatsApp de René como aviso, y el mail</td><td data-l="Quién">René avisa; Lola manda el mail</td><td data-l="Qué lleva">El WhatsApp dice que llega el mail y deja el link. El mail lleva todo</td></tr>
+<tr><td data-l="
+
+Destinatario"><strong>El resto de la base de Paula</strong> (Filonews, Ámbito, El País, Búsqueda, medios cripto)</td><td data-l="Canal">Mail, uno a uno</td><td data-l="Quién">Paula, desde <code>prensa@</code></td><td data-l="Qué lleva">Dos líneas personales, el pitch, la gacetilla en el cuerpo, el link</td></tr>
+<tr><td data-l="
+
+Destinatario"><strong>Prensa cripto en inglés</strong> (CoinDesk, The Block, Decrypt)</td><td data-l="Canal">Mail en inglés</td><td data-l="Quién">Lola</td><td data-l="Qué lleva">El ángulo regulatorio: el registro del BCU cierra en marzo</td></tr>
+</tbody>
+</table></div>
+<p><strong>Por qué así.</strong> El mail es el canal que todos aceptan y donde queda el texto para copiar. WhatsApp funciona en la región, pero desde un número desconocido se lee como spam y, si la gacetilla va pegada ahí, nadie la puede reenviar a la redacción. Con quien ya tiene relación con René, el WhatsApp es lo que hace que el mail se abra.</p>
+<p><strong>Lo que no se hace:</strong> no se manda en copia a todos (CCO masivo), no se adjunta el ZIP, no se pega la gacetilla en WhatsApp, no se usan listas de difusión y no se manda desde el motor del outreach en frío (Mica).</p></div>
+</section>
+<section id="s05">
+  <div class="cab"><div><span class="k">05 · La secuencia, atada al lanzamiento del 17-dic</span><h2 class="h">La secuencia, atada al lanzamiento del <em>17-dic</em></h2></div><span class="ord">05</span></div>
+  <div class="ficha shell prosa"><div class="tw"><table class="rwd">
+<thead>
+<tr>
+<th>Cuándo</th>
+<th>Qué</th>
+<th>Quién</th>
+</tr>
+</thead>
+<tbody>
+<tr><td data-l="
+
+Cuándo">lunes 14</td><td data-l="Qué">Casilla <code>prensa@bienalpunta.com</code> creada; Lola con acceso</td><td data-l="Quién">Mariano</td></tr>
+<tr><td data-l="
+
+Cuándo">lunes 14</td><td data-l="Qué">El Observador confirma fecha y formato</td><td data-l="Quién">René, con Marco Simeone</td></tr>
+<tr><td data-l="
+
+Cuándo">martes 15</td><td data-l="Qué">Fotos de Casa Manantial con permiso; nombre y WhatsApp del contacto de prensa</td><td data-l="Quién">el Chino · Lola</td></tr>
+<tr><td data-l="
+
+Cuándo">miércoles 16</td><td data-l="Qué">René firma la gacetilla, la cita y el texto institucional; se pegan en el kit y se corre el build final</td><td data-l="Quién">René · Mariano</td></tr>
+<tr><td data-l="
+
+Cuándo">miércoles 16, tarde</td><td data-l="Qué">Mail con embargo a El Observador</td><td data-l="Quién">Lola</td></tr>
+<tr><td data-l="
+
+Cuándo">jueves 17, 7:00</td><td data-l="Qué">Sale la nota en El Observador; se publica <code>bienalpunta.com/prensa</code> y las redes</td><td data-l="Quién">Mariano · Lola</td></tr>
+<tr><td data-l="
+
+Cuándo">jueves 17, 10:00–12:00</td><td data-l="Qué">WhatsApp de René a sus medios; mails uno a uno al resto de la base, antes del mediodía</td><td data-l="Quién">René · Paula · Lola</td></tr>
+<tr><td data-l="
+
+Cuándo">martes 22</td><td data-l="Qué">Un solo seguimiento a quien no respondió, con un dato nuevo si lo hay. Después de las fiestas, la próxima gacetilla (un speaker con OK)</td><td data-l="Quién">Paula</td></tr>
+<tr><td data-l="
+
+Cuándo">siempre</td><td data-l="Qué">Cada nota publicada entra a <code>marketing/prensa/menciones.md</code></td><td data-l="Quién">Lola</td></tr>
+</tbody>
+</table></div></div>
+</section>
+<section id="s06">
+  <div class="cab"><div><span class="k">06 · Los textos, listos para usar</span><h2 class="h">Los textos, listos para <em>usar</em></h2></div><span class="ord">06</span></div>
+  <div class="ficha shell prosa"><h3>WhatsApp de René a un periodista que conoce</h3>
+<p>Corto, en su voz. Sin adjunto: el link muestra la imagen del sitio.</p>
+<div class="cpw"><button class="pill cp" type="button">Copiar</button><pre>Hola [nombre], ¿cómo andás? Te cuento algo que estamos armando: la primera Bienal Blockchain, el 5 y 6 de marzo en Punta del Este, en el MACA. Reguladores, bancos e inversores de la región en la misma mesa, justo el mes en que cierra el registro de activos virtuales del BCU.
+
+Te mandé la gacetilla al mail. Está todo acá también: bienalpunta.com/prensa
+
+Si te interesa una nota o una charla, lo coordina Lola, que lleva la prensa. Abrazo.
+</pre></div>
+<h3>Mail a la base (español)</h3>
+<p>Asunto corto. La línea personal es obligatoria: es lo que separa un mail de un envío masivo.</p>
+<div class="cpw"><button class="pill cp" type="button">Copiar</button><pre>Asunto: Punta del Este, sede de la primera Bienal Blockchain
+
+Hola [nombre]:
+
+[Una línea sobre por qué a vos: «Vi tu nota sobre la Circular 2507 del BCU».]
+
+El 5 y 6 de marzo de 2027, Punta del Este recibe la primera Bienal Blockchain Punta: un foro privado para reguladores e instituciones financieras en el MACA y una cumbre abierta para 600 personas. Llega el mismo mes en que cierra el registro de proveedores de activos virtuales del Banco Central del Uruguay.
+
+Abajo va la gacetilla completa. Fotos, logos y datos: bienalpunta.com/prensa
+
+Si te sirve, coordinamos una entrevista con René Labarthe, de la organización.
+
+Saludos,
+[Nombre] · Prensa · Bienal Blockchain Punta
+prensa@bienalpunta.com · [WhatsApp]
+
+—
+[gacetilla pegada como texto]
+</pre></div>
+<h3>Mail con embargo a El Observador</h3>
+<div class="cpw"><button class="pill cp" type="button">Copiar</button><pre>Asunto: EMBARGO hasta el jueves 17, 7:00 · Bienal Blockchain Punta
+
+Hola [nombre]:
+
+Como hablaron con René, te mandamos primero la gacetilla de lanzamiento de la Bienal Blockchain Punta. Está embargada hasta el jueves 17 de diciembre a las 7:00 (hora de Uruguay); hasta entonces no sale a ningún otro medio.
+
+Va abajo en texto y adjunta en PDF. Fotos, logos y datos en el kit: [link privado a la sala]
+
+René está disponible para una entrevista antes de la publicación: decinos día y hora.
+
+Gracias,
+[Nombre] · Prensa · Bienal Blockchain Punta
+prensa@bienalpunta.com · [WhatsApp]
+</pre></div>
+<h3>Pitch en inglés (prensa cripto y regional)</h3>
+<div class="cpw"><button class="pill cp" type="button">Copiar</button><pre>Subject: Uruguay to host first Bienal Blockchain, March 2027
+
+Hi [name],
+
+[One line on why you: a recent piece of theirs.]
+
+On March 5–6, 2027, Punta del Este hosts the first Bienal Blockchain Punta: a private forum for regulators and financial institutions at the MACA museum, and an open summit for 600 people. It lands the same month the Central Bank of Uruguay's registry of virtual asset service providers closes.
+
+Full release below. Photos, logos and facts: bienalpunta.com/prensa?lang=en
+
+Happy to set up an interview with René Labarthe, from the organising team.
+
+Best,
+[Name] · Press · Bienal Blockchain Punta
+prensa@bienalpunta.com · [WhatsApp]
+</pre></div>
+<h3>Seguimiento (uno solo)</h3>
+<div class="cpw"><button class="pill cp" type="button">Copiar</button><pre>Asunto: Re: Punta del Este, sede de la primera Bienal Blockchain
+
+Hola [nombre], te reenvío esto por si se perdió en la semana. [Si hay: un dato nuevo, una línea.] El kit sigue acá: bienalpunta.com/prensa. ¡Buenas fiestas!
+</pre></div></div>
+</section>
+<section id="s07">
+  <div class="cab"><div><span class="k">07 · Qué falta para que salga</span><h2 class="h">Qué falta para que <em>salga</em></h2></div><span class="ord">07</span></div>
+  <div class="ficha shell prosa"><div class="tw"><table class="rwd">
+<thead>
+<tr>
+<th>Qué</th>
+<th>Quién</th>
+<th>Para cuándo</th>
+</tr>
+</thead>
+<tbody>
+<tr><td data-l="
+
+Qué">Gacetilla firmada, con la cita</td><td data-l="Quién">Paula y Lola proponen, René firma</td><td data-l="Para cuándo">miércoles 16</td></tr>
+<tr><td data-l="
+
+Qué">Texto institucional y cómo se nombra a Casa Manantial (la línea «Organiza»)</td><td data-l="Quién">René</td><td data-l="Para cuándo">miércoles 16</td></tr>
+<tr><td data-l="
+
+Qué">Casilla <code>prensa@bienalpunta.com</code></td><td data-l="Quién">Mariano</td><td data-l="Para cuándo">lunes 14</td></tr>
+<tr><td data-l="
+
+Qué">Nombre y WhatsApp del contacto de prensa</td><td data-l="Quién">Lola</td><td data-l="Para cuándo">martes 15</td></tr>
+<tr><td data-l="
+
+Qué">Fotos de Casa Manantial con permiso, y las del MACA en original</td><td data-l="Quién">el Chino · Daiana con el museo</td><td data-l="Para cuándo">martes 15</td></tr>
+<tr><td data-l="
+
+Qué">Confirmar fechas de acreditación (26-feb) y briefing (2-mar)</td><td data-l="Quién">Lola</td><td data-l="Para cuándo">martes 15</td></tr>
+<tr><td data-l="
+
+Qué"><code>/prensa</code> en el sitio, publicado el 17 a las 7:00</td><td data-l="Quién">Mariano, con OK de René</td><td data-l="Para cuándo">jueves 17</td></tr>
+</tbody>
+</table></div></div>
+</section>
+<section id="s08">
+  <div class="cab"><div><span class="k">08 · Lo que hay que decidir</span><h2 class="h">Lo que hay que <em>decidir</em></h2></div><span class="ord">08</span></div>
+  <div class="ficha shell prosa"><ol>
+<li><strong>¿La sala va en <code>bienalpunta.com/prensa</code>?</strong> Propuesta: sí. La alternativa es bienal-docs (GitHub Pages), que funciona pero no es el dominio del evento. Decide Mariano.</li>
+<li><strong>¿Quién firma los mails: Lola desde <code>prensa@</code>, o René?</strong> Propuesta: Lola desde <code>prensa@</code> con copia a René, y René solo en el WhatsApp. Así la relación queda en la casilla y no en un teléfono. Deciden René y Lola.</li>
+<li><strong>¿El kit sale en inglés el mismo día?</strong> Propuesta: sí; ya está armado, y la prensa cripto lee en inglés. Decide René.</li>
+</ol></div>
+</section>
+</main>
+<footer class="wrap">
+  <div class="ficha shell">
+    <div>
+      <a class="lock" href="#inicio" style="margin-bottom:10px"><span class="p" style="font-size:26px">BIENAL</span><span class="s" style="font-size:28px">Blockchain</span><span class="p" style="font-size:26px">PUNTA 2027</span></a>
+      <p class="small mut" style="max-width:78ch">Fuentes: marketing/prensa/2026-12-11-kit-de-prensa-propuesta.md · marketing/prensa/kit-de-prensa.md · plan 360 § 07 · research/2026-12-09-prensa.md · research web del 11-dic.</p>
+      <p style="margin-top:10px"><span class="sello">Borrador · Equipo</span> <span class="small mut" style="margin-left:8px">Para Mariano, René, Lola y Paula</span></p>
+    </div>
+    <ol class="eds" style="margin:0;padding:0"><li><span>Nº 001</span><b>2027</b><span>en construcción</span></li><li><span>Nº 002</span><b>2029</b><span>por venir</span></li><li><span>Nº 003</span><b>2031</b><span>por venir</span></li></ol>
+  </div>
+</footer>
+<script>
+(() => {
+const root = document.documentElement, tog = document.getElementById("tog");
+const night = v => { root.classList.toggle("noche", v); tog.setAttribute("aria-pressed", String(v)); try { localStorage.setItem("bp-noche", v ? "1" : "0"); } catch (e) {} };
+tog.addEventListener("click", () => night(!root.classList.contains("noche")));
+try { if (localStorage.getItem("bp-noche") === "1") night(true); } catch (e) {}
+document.querySelectorAll(".cpw .cp").forEach(b => b.addEventListener("click", async () => {
+  const t = b.nextElementSibling.innerText;
+  try { await navigator.clipboard.writeText(t); b.textContent = "Copiado"; } catch (e) { const r = document.createRange(); r.selectNodeContents(b.nextElementSibling); getSelection().removeAllRanges(); getSelection().addRange(r); b.textContent = "Seleccionado"; }
+  setTimeout(() => (b.textContent = "Copiar"), 1600);
+}));
+const links = [...document.querySelectorAll(".nav a")];
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.toggleAttribute("aria-current", a.getAttribute("href") === "#" + e.target.id)); }), { rootMargin: "-30% 0px -60% 0px" });
+document.querySelectorAll("main section[id]").forEach(s => io.observe(s));
+})();
+</script>
+<script>/* zero-fix.js · regla dura del cero pixel — no sacar: marca/_engine/zero_fix.py */
+/* El cero de Handjet se lee como un ocho (René, 2026-10-06): en todo texto
+   compuesto en --pixel el «0» se DIBUJA como «O» mayúscula de la misma fuente.
+   El «0» queda en el DOM (transparente, encima) y la «O» es un ::before — se ve
+   la O, se copia el 0. Corre al final, después de que la página se armó. */
+(function () {
+  const st = document.createElement("style");
+  st.textContent = ".z0{position:relative}.z0::before{content:'O'}" +
+    ".z0>b{position:absolute;left:0;top:0;font:inherit;-webkit-text-fill-color:transparent;color:transparent}";
+  document.head.appendChild(st);
+  const isPix = (el) => /^\s*"?Handjet/.test(getComputedStyle(el).fontFamily);
+  const fix = (root) => {
+    if (!root || root.nodeType !== 1) return;
+    const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), hits = [];
+    for (let n; (n = w.nextNode());) {
+      const el = n.parentElement;
+      if (n.nodeValue.includes("0") && el && !el.closest(".z0") && isPix(el)) hits.push(n);
+    }
+    hits.forEach((n) => {
+      const frag = document.createDocumentFragment();
+      n.nodeValue.split(/(0)/).forEach((s) => {
+        if (s === "0") {
+          const z = document.createElement("span"); z.className = "z0";
+          const b = document.createElement("b"); b.textContent = "0"; z.appendChild(b);
+          frag.appendChild(z);
+        } else if (s) frag.appendChild(document.createTextNode(s));
+      });
+      n.parentNode.replaceChild(frag, n);
+    });
+  };
+  const run = () => fix(document.body);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(run); else run();
+  run();
+  new MutationObserver((ms) => ms.forEach((m) => fix(m.target.nodeType === 1 ? m.target : m.target.parentElement)))
+    .observe(document.body, { childList: true, characterData: true, subtree: true });
+})();
+</script>
+</body>
+</html>
