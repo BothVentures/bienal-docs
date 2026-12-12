@@ -2,7 +2,7 @@ PUNTA DEL ESTE SERÁ SEDE DE LA PRIMERA BIENAL BLOCKCHAIN
 
 El 5 y 6 de marzo de 2027, Punta del Este recibe la primera edición de la Bienal Blockchain Punta, un encuentro que reúne a inversores, reguladores y a quienes diseñan la infraestructura financiera de la región. Tendrá un foro privado, por invitación, y una cumbre abierta para 600 asistentes.
 
-Punta del Este, 15 de diciembre de 2026 [a confirmar según la programación del medio]. La Bienal se realiza en el Museo de Arte Contemporáneo Atchugarry (MACA) y en Casa Manantial. Busca abrir el diálogo entre los actores financieros, tecnológicos e institucionales de América Latina en un momento en que las reglas se están escribiendo: el registro de proveedores de servicios de activos virtuales del Banco Central del Uruguay cierra el 31 de marzo de 2027, el mismo mes del encuentro.
+Punta del Este, 15 de diciembre de 2026 (fecha sugerida de release). La Bienal se realiza en el Museo de Arte Contemporáneo Atchugarry (MACA) y en Casa Manantial. Busca abrir el diálogo entre los actores financieros, tecnológicos e institucionales de América Latina en un momento en que las reglas se están escribiendo: el registro de proveedores de servicios de activos virtuales del Banco Central del Uruguay cierra el 31 de marzo de 2027, el mismo mes del encuentro.
 
 La primera edición tiene dos jornadas:
 
