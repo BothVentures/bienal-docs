@@ -8,9 +8,9 @@ bienal-punta_maca-vista-aerea.jpg
   ES: El Museo de Arte Contemporáneo Atchugarry (MACA), sede del Foro, visto desde el aire. Foto: Cortesía MACA.
   EN: The Atchugarry Museum of Contemporary Art (MACA), venue of the Forum, from the air. Photo: Courtesy of MACA.
 
-bienal-punta_maca-exterior.jpg
-  ES: El MACA, en Manantiales, Punta del Este. Foto: Embajada de los Estados Unidos en Uruguay · dominio público.
-  EN: MACA, in Manantiales, Punta del Este. Photo: U.S. Embassy in Uruguay · public domain.
+bienal-punta_maca-parque.jpg
+  ES: El parque de esculturas del MACA, en Manantiales, Punta del Este, al atardecer. Foto: Cortesía MACA.
+  EN: The MACA sculpture park, in Manantiales, Punta del Este, at sunset. Photo: Courtesy of MACA.
 
 bienal-punta_casa-manantial.jpg
   ES: Casa Manantial, en Montoya, Punta del Este: una de las dos sedes de la Bienal. Foto: Cortesía Casa Manantial.
