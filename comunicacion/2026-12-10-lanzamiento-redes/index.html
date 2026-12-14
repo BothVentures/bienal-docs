@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Bienal Punta · kit de lanzamiento</title>
+<meta name="claude:search" content="Kit de lanzamiento en redes sociales de un evento: placas para Instagram, LinkedIn y X en inglés y español, con el texto de cada post listo para copiar. Se recorren las placas en un carrusel, se cambia el idioma y se copia cada texto. Papel blanco, tinta casi negra, pintura clásica cortada en píxeles.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;900&family=Handjet:wght@400..900&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap">
+<style>
+/* VOICE: el programa impreso de un museo; frases cortas, lugares exactos.
+   IDEA: la mesa de trabajo de la Bienal (guidelines-hnc §18): fichas blancas sobre mesa gris.
+   PICTURE: las placas mismas, a escala, en carrusel.
+   COLOUR and TYPE: papel #FFF, casi negro #12140F, olivo #6B6C5C, mesa #E7E7E2; Archivo, Handjet, Instrument Serif, Plex Mono.
+   LAYOUT: barra, hero con las tres redes, una sección por red, orden de salida, firma, por qué. */
+:root{color-scheme:light dark;--mesa:light-dark(#E7E7E2,#0C0E09);--ficha:light-dark(#fff,#1D2016);--ficha2:light-dark(#F3F3EF,#12140F);
+ --ink:light-dark(#12140F,#F2EDE4);--ink2:light-dark(#6B6C5C,#B9BAAE);--edge:light-dark(rgba(18,20,15,.08),rgba(242,237,228,.1));
+ --disp:"Archivo","Helvetica Neue",Arial,sans-serif;--pixel:"Handjet","Archivo",monospace;--tema:"Instrument Serif",Georgia,serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--mesa);color:var(--ink);font:16px/1.55 var(--disp);overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(3vw,14px)}
+.bar{position:sticky;top:10px;z-index:9;margin-top:10px}
+.bar .in{display:flex;align-items:center;gap:12px;background:color-mix(in srgb,var(--ficha) 88%,transparent);backdrop-filter:blur(16px);border-radius:999px;padding:8px 10px 8px 18px;box-shadow:0 10px 30px rgba(18,20,15,.08)}
+.lock{display:flex;align-items:baseline;gap:.3em;white-space:nowrap;text-decoration:none;color:inherit}
+.lock b{font:800 22px/1 var(--pixel);letter-spacing:.04em}.lock i{font:400 24px/1 var(--tema);font-style:italic}
+.nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+.nav a{font:600 12px/1 var(--mono);text-decoration:none;color:var(--ink2);padding:10px 12px;border-radius:999px;white-space:nowrap}
+.nav a:hover{background:var(--ficha2);color:var(--ink)}
+.seg{display:flex;background:var(--ficha2);border-radius:999px;padding:3px;flex:none}
+.seg button{appearance:none;border:0;background:none;color:var(--ink2);font:600 13px/1 var(--mono);padding:10px 14px;border-radius:999px;cursor:pointer;min-height:40px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--mesa)}
+.ficha{background:var(--ficha);border-radius:28px;padding:clamp(18px,2.8vw,34px);box-shadow:0 14px 36px rgba(18,20,15,.07)}
+section{padding-top:clamp(28px,4vw,52px)}
+.k{font:600 12px/1.3 var(--mono);color:var(--ink2);display:block;margin-bottom:8px}
+.h{font:900 clamp(32px,4.6vw,52px)/1.02 var(--disp);letter-spacing:-.03em;text-wrap:balance}
+.h em{font-family:var(--tema);font-weight:400;letter-spacing:-.01em}
+h2{font:900 clamp(26px,3vw,36px)/1.05 var(--disp);letter-spacing:-.025em}
+h2 em{font-family:var(--tema);font-weight:400}
+.lead{font-size:clamp(17px,1.6vw,20px);line-height:1.45;max-width:62ch;margin-top:14px}
+.mut{color:var(--ink2)}
+.num{font:800 40px/.9 var(--pixel)}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px;align-items:center}
+.hero .pics{display:grid;grid-template-columns:4fr 4fr;grid-template-rows:auto auto;gap:10px}
+.hero .pics img{width:100%;display:block;box-shadow:0 10px 30px rgba(18,20,15,.15)}
+.hero .pics .x{grid-column:1/3}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:22px}
+.facts div{background:var(--ficha2);border-radius:12px;padding:12px 14px}
+.facts span{display:block;font:600 12px var(--mono);color:var(--ink2);margin-top:4px}
+.cab{display:flex;align-items:end;justify-content:space-between;gap:16px;margin:0 6px 14px}
+.cab .num{font-size:44px}
+.two{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:12px}
+.car{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.car figure{flex:0 0 min(78%,360px);margin:0;scroll-snap-align:start}
+.car img{width:100%;display:block;box-shadow:0 8px 24px rgba(18,20,15,.12)}
+.car figcaption{font-size:13px;line-height:1.4;color:var(--ink2);margin-top:8px}
+.ctl{display:flex;gap:8px;margin-top:10px}
+.ctl button,.cp{appearance:none;border:1px solid var(--edge);background:var(--ficha2);color:var(--ink);font:600 13px var(--mono);border-radius:999px;padding:0 16px;min-height:44px;cursor:pointer}
+.ctl button:focus-visible,.cp:focus-visible,.seg button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.txt{background:var(--ficha2);border-radius:18px;padding:18px 20px;margin-top:12px}
+.txt .top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
+.txt pre{margin:0;white-space:pre-wrap;font:16px/1.55 var(--disp);overflow-wrap:anywhere}
+.txt .w{font:600 12px var(--mono);color:var(--ink2)}
+.solo img{width:100%;display:block;box-shadow:0 10px 30px rgba(18,20,15,.15)}
+ol.steps{list-style:none;padding:0;margin:0;display:grid;gap:8px;counter-reset:s}
+ol.steps li{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:14px;background:var(--ficha2);border-radius:14px;padding:14px 16px;counter-increment:s}
+ol.steps li::before{content:counter(s);font:800 34px/.9 var(--pixel)}
+ol.steps b{display:block}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font:600 12px var(--mono);color:var(--ink2);padding:0 10px 10px;border-bottom:1px solid var(--edge)}
+td{padding:12px 10px;border-bottom:1px solid var(--edge);vertical-align:top;line-height:1.45}
+tr:last-child td{border-bottom:0}
+.pill{display:inline-block;font:600 12px/1 var(--mono);padding:6px 10px;border-radius:999px;white-space:nowrap;background:color-mix(in srgb,#9FB185 45%,var(--ficha));color:#12140F}
+.pill.r{background:color-mix(in srgb,#E8503F 34%,var(--ficha))}
+footer{padding:40px 0 60px;font-size:13px;color:var(--ink2)}
+@media(max-width:860px){.hero,.two{grid-template-columns:1fr}.nav{display:none}.bar .in{justify-content:space-between}}
+@media(max-width:600px){.facts{grid-template-columns:1fr}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;font:600 11px/1.6 var(--mono);color:var(--ink2)}}
+@media(prefers-reduced-motion:no-preference){.car{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<div class="wrap bar"><div class="in">
+  <a class="lock" href="#top"><b>BIENAL</b><i>Punta</i></a>
+  <nav class="nav"><a href="#instagram">Instagram</a><a href="#linkedin">LinkedIn</a><a href="#x">X</a><a href="#orden">Orden de salida</a></nav>
+  <div class="seg" role="group" aria-label="Idioma de las placas"><button data-l="en" aria-pressed="true">EN</button><button data-l="es" aria-pressed="false">ES</button></div>
+</div></div>
+
+<main class="wrap" id="top">
+<section><div class="ficha hero">
+  <div>
+    <span class="k">Lanzamiento en redes · primera aparición</span>
+    <h1 class="h">El nombre, la fecha y <em>la mesa</em>, el mismo día en las tres redes.</h1>
+    <p class="lead">La primera vez que alguien busca a la Bienal tiene que encontrarla entera y en su voz. Cada placa sale del sistema Hyper-Neo-Class: papel, casi negro, una pintura del Met (dominio público) cortada por la celda, y el texto apoyado en una placa que crece desde él. Speakers, partners e instituciones se suman en anuncios propios, a medida que confirman.</p>
+    <div class="facts">
+      <div><b>16 placas</b><span>8 en inglés · 8 en español</span></div>
+      <div><b>3 redes + story</b><span>1080×1350 · 1200×1500 · 1600×900 · 1080×1920</span></div>
+      <div><b>Bilingüe</b><span>Inglés primero, español abajo</span></div>
+    </div>
+  </div>
+  <div class="pics">
+    <img data-p="ig-1" alt="Portada de Instagram">
+    <img data-p="li-1" alt="Placa de LinkedIn">
+    <img class="x" data-p="x-1" alt="Placa de X">
+  </div>
+</div></section>
+
+<section id="instagram">
+  <div class="cab"><div><span class="k">Instagram · el lugar y las personas</span><h2>Carrusel de cinco, <em>más una story</em></h2></div><span class="num">IG</span></div>
+  <div class="ficha">
+    <div class="car" id="car" tabindex="0" aria-label="Carrusel de Instagram"></div>
+    <div class="ctl"><button id="prev" aria-label="Placa anterior">← Anterior</button><button id="next" aria-label="Placa siguiente">Siguiente →</button></div>
+    <div class="two" style="margin-top:14px">
+      <div class="txt"><div class="top"><span class="w">Pie del carrusel · inglés arriba, español abajo · ~45 palabras cada uno</span><button class="cp" data-c="ig">Copiar</button></div><pre id="t-ig"></pre></div>
+      <div class="txt"><div class="top"><span class="w">Bio · 150 caracteres</span><button class="cp" data-c="igbio">Copiar</button></div><pre id="t-igbio"></pre>
+        <p class="mut" style="font-size:14px;margin-top:12px">Ubicación: MACA. Etiquetas: el MACA y Casa Manantial en la primera placa, con sus cuentas oficiales (confirmar el usuario de cada uno antes de publicar). Story: la placa vertical con el sticker de enlace a bienalpunta.com.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="linkedin">
+  <div class="cab"><div><span class="k">LinkedIn · canal principal</span><h2>Post de la página, <em>con documento</em></h2></div><span class="num">LI</span></div>
+  <div class="two">
+    <div class="ficha solo"><img data-p="li-1" alt="Placa de LinkedIn 1200×1500"><p class="mut" style="font-size:14px;margin-top:12px">En la página va el documento de cinco placas (son las mismas del carrusel de Instagram, en PDF). Esta placa sola es para los reposts personales de René, las cámaras y los aliados.</p></div>
+    <div class="ficha">
+      <div class="txt" style="margin-top:0"><div class="top"><span class="w">Post de la página · ~120 palabras por idioma</span><button class="cp" data-c="li">Copiar</button></div><pre id="t-li"></pre></div>
+      <div class="txt"><div class="top"><span class="w">Primer comentario: el link, para que el post no pierda alcance</span><button class="cp" data-c="lic">Copiar</button></div><pre id="t-lic"></pre></div>
+      <div class="txt"><div class="top"><span class="w">Texto sugerido para el eco: René, cámaras, aliados</span><button class="cp" data-c="eco">Copiar</button></div><pre id="t-eco"></pre></div>
+    </div>
+  </div>
+</section>
+
+<section id="x">
+  <div class="cab"><div><span class="k">X · datos y cobertura</span><h2>Un hilo de dos, <em>fijado</em></h2></div><span class="num">X</span></div>
+  <div class="ficha">
+    <div class="solo"><img data-p="x-1" alt="Placa de X 1600×900"></div>
+    <div class="two" style="margin-top:4px">
+      <div class="txt"><div class="top"><span class="w">Hilo · el 1 con la placa en inglés, el 2 con la placa en español</span><button class="cp" data-c="x">Copiar</button></div><pre id="t-x"></pre></div>
+      <div class="txt"><div class="top"><span class="w">Bio de X y tagline de LinkedIn</span><button class="cp" data-c="xbio">Copiar</button></div><pre id="t-xbio"></pre></div>
+    </div>
+  </div>
+</section>
+
+<section id="orden">
+  <div class="cab"><div><span class="k">El día del lanzamiento</span><h2>Orden de salida</h2></div></div>
+  <div class="ficha"><ol class="steps">
+    <li><div><b>Cuentas listas antes de publicar.</b> Bio y link con UTM en las tres. En Instagram, nombre visible «Bienal Punta» (la identidad durable; «Blockchain» va en lo de la edición 2027). Cada canal con alguien que responda mensajes.</div></li>
+    <li><div><b>LinkedIn estrena,</b> junto con la gacetilla. Post de la página con el documento de cinco placas, y el link en el primer comentario.</div></li>
+    <li><div><b>X, a continuación.</b> Hilo de dos (inglés y español), fijado en el perfil.</div></li>
+    <li><div><b>Instagram, en tres posts seguidos,</b> para que la primera fila de la grilla quede completa: primero la sede (placa 4), después la pregunta (placa 2) y al final el carrusel, que queda arriba. La story con el link, el mismo día.</div></li>
+    <li><div><b>El eco.</b> René, las cámaras y los aliados publican en su LinkedIn personal la placa sola con el texto sugerido. Cada uno decide si lo hace; nadie se nombra como aval en la pieza.</div></li>
+    <li><div><b>La semana siguiente, en Instagram:</b> el formato (placa 3) y la mesa (placa 5) como posts sueltos. Con eso la cuenta llega a las seis piezas que pide el plan 360 para abrir Instagram.</div></li>
+  </ol></div>
+</section>
+
+
+
+
+</main>
+<footer class="wrap">Imágenes: Giovanni Battista Tiepolo, <i>The Apotheosis of the Spanish Monarchy</i>, 1760s, The Met 37.165.3, CC0 · Carle Vernet, <i>The Triumph of Aemilius Paulus</i>, 1789, The Met 06.144, CC0 · MACA, Embajada de los Estados Unidos, dominio público. Para guardar una placa: clic derecho sobre la imagen.</footer>
+
+<script>
+{
+const UTM = s => `bienalpunta.com/?utm_source=${s}&utm_medium=social&utm_campaign=launch`;
+const C = {
+ig:`Bienal Blockchain Punta 2027. 5–6 March 2027, at MACA and Casa Manantial, Punta del Este. Two days, two layers: the Forum and the Dinner on Friday, the Summit and the Closing Reception on Saturday. Every two years. Tickets open soon, link in bio.
+
+Bienal Blockchain Punta 2027. 5 y 6 de marzo de 2027, en el MACA y Casa Manantial, Punta del Este. Dos días, dos capas: el Foro y la Cena el viernes, la Cumbre y la recepción de cierre el sábado. Cada dos años. Las entradas abren pronto, link en la bio.
+
+Images: G. B. Tiepolo, The Apotheosis of the Spanish Monarchy, 1760s, The Met, CC0 · MACA, U.S. Embassy Montevideo, public domain.`,
+igbio:`Capital, rules, infrastructure. One table. Every two years in Punta del Este. 5–6 March 2027 · MACA
+${UTM('instagram')}`,
+li:`Bienal Blockchain Punta 2027. 5–6 March 2027. Punta del Este, Uruguay.
+
+The institutional platform where Southern Cone capital, the people who regulate it and the people who build its infrastructure sit at the same table. Every two years, in Punta del Este.
+
+Two days, two layers. Friday: the Forum, behind closed doors at MACA, and the Dinner at Casa Manantial. Saturday: the Summit, open, at MACA, and the Closing Reception at Casa Manantial.
+
+The question of this edition: what are the opportunities and threats in a post-money world? It runs through three blocks: Stablecoins & Payments, RWA & Tokenization, and Agentic Finance & Commerce.
+
+600 attendees. Tickets open soon.
+
+Speakers, partners and institutions are announced on this page as each one confirms.
+
+—
+
+Bienal Blockchain Punta 2027. 5 y 6 de marzo de 2027. Punta del Este, Uruguay.
+
+La plataforma institucional donde el capital del Cono Sur, quienes lo regulan y quienes construyen su infraestructura se sientan a la misma mesa. Cada dos años, en Punta del Este.
+
+Dos días, dos capas. Viernes: el Foro, a puertas cerradas en el MACA, y la Cena en Casa Manantial. Sábado: la Cumbre, abierta, en el MACA, y la recepción de cierre en Casa Manantial.
+
+La pregunta de esta edición: ¿cuáles son las oportunidades y las amenazas en un mundo post-dinero? La recorren tres bloques: Stablecoins & Payments, RWA & Tokenization y Agentic Finance & Commerce.
+
+600 asistentes. Las entradas abren pronto.
+
+Speakers, partners e instituciones se anuncian en esta página a medida que confirman.`,
+lic:UTM('linkedin'),
+eco:`The Bienal Blockchain Punta 2027 is now public: 5–6 March 2027, at MACA and Casa Manantial, Punta del Este. ${UTM('linkedin')}
+
+La Bienal Blockchain Punta 2027 ya es pública: 5 y 6 de marzo de 2027, en el MACA y Casa Manantial, Punta del Este.`,
+x:`1/ Bienal Blockchain Punta 2027. 5–6 March 2027, Punta del Este, Uruguay. Capital, rules, infrastructure. One table. ${UTM('x')}
+
+2/ Bienal Blockchain Punta 2027. 5 y 6 de marzo de 2027, Punta del Este, Uruguay. Capital, reglas, infraestructura. Una mesa. ${UTM('x')}`,
+xbio:`X: Capital, rules, infrastructure. One table. Every two years in Punta del Este, Uruguay. Next edition: 5–6 March 2027.
+
+LinkedIn (tagline): Capital, rules and infrastructure at one table. Every two years in Punta del Este, Uruguay.`
+};
+for (const k in C) document.getElementById('t-'+k).textContent = C[k];
+
+const ALT = [
+ 'The Bienal Blockchain Punta 2027 name on a white plate cut into a detail of Tiepolo\'s Apotheosis of the Spanish Monarchy. Punta del Este, Uruguay, 5–6 March 2027.',
+ 'The question of this edition: What are the opportunities and threats in a post-money world?',
+ 'Two days, two layers. Friday 5: the Forum at MACA, closed doors, and the Dinner at Casa Manantial. Saturday 6: the Summit at MACA, open, and the Closing Reception at Casa Manantial.',
+ 'The Museo de Arte Contemporáneo Atchugarry in Manantiales. The Forum and the Summit take place inside a museum open year-round.',
+ 'Capital, rules, infrastructure. One table. Three blocks: Stablecoins & Payments, RWA & Tokenization, Agentic Finance & Commerce. 600 attendees.',
+ 'Story: the Bienal Blockchain Punta 2027 name over Tiepolo, with the link to bienalpunta.com.'
+];
+const SLIDES = ['ig-1','ig-2','ig-3','ig-4','ig-5','st-1'];
+const car = document.getElementById('car');
+car.innerHTML = SLIDES.map((p,i)=>`<figure><img data-p="${p}" alt=""><figcaption><b>${i<5?'Placa '+(i+1):'Story'}</b> · texto alternativo: <span></span></figcaption></figure>`).join('');
+car.querySelectorAll('figure').forEach((f,i)=>{f.querySelector('span').textContent=ALT[i];f.querySelector('img').alt=ALT[i]});
+
+let lang='en';
+try{lang=localStorage.getItem('bp-lang')||'en'}catch(e){}
+const paint=()=>{
+  document.querySelectorAll('img[data-p]').forEach(im=>im.src=`placas/${im.dataset.p}-${lang}.png`);
+  document.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));
+};
+document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{lang=b.dataset.l;try{localStorage.setItem('bp-lang',lang)}catch(e){}paint()}));
+paint();
+
+const step=d=>{const w=car.querySelector('figure').getBoundingClientRect().width+12;car.scrollBy({left:d*w})};
+document.getElementById('prev').onclick=()=>step(-1);document.getElementById('next').onclick=()=>step(1);
+car.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){step(1);e.preventDefault()}if(e.key==='ArrowLeft'){step(-1);e.preventDefault()}});
+
+document.querySelectorAll('.cp').forEach(b=>b.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText(C[b.dataset.c]);b.textContent='Copiado'}catch(e){b.textContent='Seleccioná el texto'}
+  setTimeout(()=>b.textContent='Copiar',1600);
+}));
+
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+}
+</script>
+<script>/* zero-fix.js · regla dura del cero pixel — no sacar: marca/_engine/zero_fix.py */
+/* El cero de Handjet se lee como un ocho (René, 2026-10-06): en todo texto
+   compuesto en --pixel el «0» se DIBUJA como «O» mayúscula de la misma fuente.
+   El «0» queda en el DOM (transparente, encima) y la «O» es un ::before — se ve
+   la O, se copia el 0. Corre al final, después de que la página se armó. */
+(function () {
+  const st = document.createElement("style");
+  st.textContent = ".z0{position:relative}.z0::before{content:'O'}" +
+    ".z0>b{position:absolute;left:0;top:0;font:inherit;-webkit-text-fill-color:transparent;color:transparent}";
+  document.head.appendChild(st);
+  const isPix = (el) => /^\s*"?Handjet/.test(getComputedStyle(el).fontFamily);
+  const fix = (root) => {
+    if (!root || root.nodeType !== 1) return;
+    const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), hits = [];
+    for (let n; (n = w.nextNode());) {
+      const el = n.parentElement;
+      if (n.nodeValue.includes("0") && el && !el.closest(".z0") && isPix(el)) hits.push(n);
+    }
+    hits.forEach((n) => {
+      const frag = document.createDocumentFragment();
+      n.nodeValue.split(/(0)/).forEach((s) => {
+        if (s === "0") {
+          const z = document.createElement("span"); z.className = "z0";
+          const b = document.createElement("b"); b.textContent = "0"; z.appendChild(b);
+          frag.appendChild(z);
+        } else if (s) frag.appendChild(document.createTextNode(s));
+      });
+      n.parentNode.replaceChild(frag, n);
+    });
+  };
+  const run = () => fix(document.body);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(run); else run();
+  run();
+  new MutationObserver((ms) => ms.forEach((m) => fix(m.target.nodeType === 1 ? m.target : m.target.parentElement)))
+    .observe(document.body, { childList: true, characterData: true, subtree: true });
+})();
+</script>
+</body>
+</html>
